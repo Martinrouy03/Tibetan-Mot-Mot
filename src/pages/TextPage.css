@@ -1075,6 +1075,10 @@
   color: #aaa;
 }
 
+.section-rf-intro .phrase-special .phrase-text {
+  color: #c9a84c;
+}
+
 .ch-supplique-layout {
   display: flex;
   flex-direction: row-reverse;

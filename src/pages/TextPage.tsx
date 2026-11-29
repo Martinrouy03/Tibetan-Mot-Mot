@@ -232,6 +232,7 @@ export default function TextPage() {
 
   const [pemaKarpoCollapsed, setPemaKarpoCollapsed] = useState(false);
   const [visuCollapsed, setVisuCollapsed] = useState(false);
+  const [rfIntroCollapsed, setRfIntroCollapsed] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [mobileSettingsOpen, setMobileSettingsOpen] = useState(false);
   const [scrollingMantraId, setScrollingMantraId] = useState<string | null>(
@@ -1101,12 +1102,21 @@ export default function TextPage() {
                           {visuCollapsed ? "▶" : "▼"}
                         </button>
                       )}
+                      {section.id === "rf-intro" && (
+                        <button
+                          className="collapse-btn"
+                          onClick={() => setRfIntroCollapsed((c) => !c)}
+                        >
+                          {rfIntroCollapsed ? "▶" : "▼"}
+                        </button>
+                      )}
                     </div>
                   </>
                 )}
                 <div className="phrases">
                   {(section.id === "ch-pema-karpo" && pemaKarpoCollapsed) ||
-                   ((section.id === "ch-visualisation" || section.id === "ch-en-visu" || section.id === "ch-kibi-en-visu") && visuCollapsed)
+                   ((section.id === "ch-visualisation" || section.id === "ch-en-visu" || section.id === "ch-kibi-en-visu") && visuCollapsed) ||
+                   (section.id === "rf-intro" && rfIntroCollapsed)
                     ? null
                     : isHommageSection
                       ? pairs.map(({ label, normal, image }) => {
@@ -1829,6 +1839,18 @@ export default function TextPage() {
                       );
                       if (!firstNormal) return;
                       scrollToPhrase(firstNormal.id);
+                    }}
+                  >
+                    ↑
+                  </button>
+                )}
+                {section.id === "lt-conclusion" && (
+                  <button
+                    className="scroll-top-btn"
+                    onClick={() => {
+                      phraseRefs.current
+                        .get("lt-intro-1")
+                        ?.scrollIntoView({ behavior: "instant", block: "center" });
                     }}
                   >
                     ↑

@@ -29,6 +29,7 @@ import { pratiqueChenrezikKibiEn } from "./pratique-chenrezik-kibi-en";
 import { longLifePrayersEn } from "./long-life-prayers-en";
 import { mahakalaEn } from "./mahakala-en";
 import { refuge } from "./refuge";
+import { louangeTara } from "./louange-tara";
 
 const lojong7Points: PracticeText = {
   id: "lojong-7-points",
@@ -76,6 +77,7 @@ export const textesSoutras: PracticeText[] = [
 ];
 
 export const textesPrieres: PracticeText[] = [
+  { ...louangeTara, lang: "fr", baseId: "louange-tara" },
   { ...louangeManjushri, lang: "fr", baseId: "louange-manjushri" },
   { ...dewachen, lang: "fr", baseId: "dewachen" },
   { ...louange12Actes, lang: "fr", baseId: "louange-12-actes" },
