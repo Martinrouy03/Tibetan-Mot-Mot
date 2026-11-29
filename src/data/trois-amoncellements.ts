@@ -1514,7 +1514,7 @@ export const troisAmoncellements: PracticeText = {
           type: "normal",
           tibetan: "བདག་གིས་སྐྱེ་བ་འདི་དང་།",
           phonetics: "dak gui kyéwa di dang",
-          translation: "Moi, dans cette vie et",
+          translation: "Dans cette vie et",
           words: [
             { tibetan: "བདག་གིས", phonetics: "dak gui", translation: "moi" },
             { tibetan: "སྐྱེ་བ", phonetics: "kyéwa", translation: "vie" },
@@ -1530,8 +1530,7 @@ export const troisAmoncellements: PracticeText = {
           type: "normal",
           tibetan: "སྐྱེ་བ་ཐོག་མ་དང་མཐའ་མ་མ་མཆིས་པ་ནས།",
           phonetics: "kyéwa / tokma / dang / t'a ma ma chi pa / né",
-          translation:
-            "dans les autres vies depuis [un temps] sans commencement ni fin,",
+          translation: "dans toutes celles en nombre infini qui ont jalonné,",
           words: [
             { tibetan: "སྐྱེ་བ་", phonetics: "kyéwa", translation: "vies" },
             {
@@ -1557,7 +1556,8 @@ export const troisAmoncellements: PracticeText = {
           type: "normal",
           tibetan: "འཁོར་བ་ན་འཁོར་བའི་སྐྱེ་གནས་ཐམས་ཅད་དུ་",
           phonetics: "k'orwa na k'orwai kyéné t'amtché dou",
-          translation: "errant dans toutes les destinées du samsara",
+          translation:
+            "ma ronde dans le cycle des existences depuis des temps sans commencement,",
           words: [
             {
               tibetan: "འཁོར་བ་ན་",
