@@ -517,6 +517,21 @@ export default function TextPage() {
 
   const handleScrollNext = useCallback(() => {
     const viewportHeight = window.innerHeight;
+
+    // lt-tara-pair : sauter au prochain header de stance
+    const taraPairs = Array.from(
+      document.querySelectorAll<HTMLElement>(".lt-tara-pair"),
+    );
+    if (taraPairs.length > 0) {
+      const headerHeight = (document.querySelector<HTMLElement>(".header") ?? document.querySelector<HTMLElement>("header"))?.offsetHeight ?? 0;
+      const next = taraPairs.find(el => el.getBoundingClientRect().top > headerHeight + 4);
+      if (next) {
+        const targetY = window.scrollY + next.getBoundingClientRect().top - headerHeight;
+        window.scrollTo({ top: targetY, behavior: "smooth" });
+        return;
+      }
+    }
+
     // hommageEls en ordre document (index = position dans la section)
     const hommageEls = Array.from(
       document.querySelectorAll<HTMLElement>(".ta-hommage-pair"),
