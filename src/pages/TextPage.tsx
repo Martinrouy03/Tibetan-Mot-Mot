@@ -1448,6 +1448,66 @@ export default function TextPage() {
                                 return <div key={phrase.id} style={{ height: "1rem" }} />;
                               }
 
+                              if (phrase.type === "tara-stance-header") {
+                                const verses = filteredPhrases.slice(idx + 1, idx + 5).filter(v => v.type === "normal");
+                                return (
+                                  <div key={phrase.id} className="lt-tara-pair">
+                                    {phrase.src && (
+                                      <div className="lt-tara-image">
+                                        <img src={phrase.src} alt="" className="phrase-image" />
+                                      </div>
+                                    )}
+                                    <div className="lt-tara-right">
+                                      {phrase.translation && (
+                                        <h3 className="lt-tara-title">{(() => {
+                                          const parts = phrase.translation.split(" - ");
+                                          return parts.length === 2
+                                            ? <>[{parts[0]} - <span className="tibetan" style={{ fontSize: "calc(var(--tibetan-font-size, 20px) * 0.72 + 2px)" }}>{parts[1]}</span>]</>
+                                            : <>[{phrase.translation}]</>;
+                                        })()}</h3>
+                                      )}
+                                      {verses.map(v => {
+                                        const isSelected = interactionMode === "fixed" || selectedPhraseId === v.id;
+                                        return (
+                                          <div
+                                            key={v.id}
+                                            ref={(el) => setPhraseRef(v.id, el)}
+                                            data-phrase-id={v.id}
+                                            className={`phrase-container ${interactionMode === "fixed" ? "phrase-no-interact" : ""}`}
+                                            onClick={() => interactionMode !== "fixed" && handlePhraseClick(v.id)}
+                                          >
+                                            {isSelected ? (
+                                              <PhraseBreakdown
+                                                phrase={v}
+                                                displayMode={displayMode}
+                                                showTranslation={showTranslation}
+                                                translationAbove={breakdownTranslationAbove}
+                                              />
+                                            ) : (
+                                              <div className="phrase">
+                                                <span className={`phrase-text ${displayMode === "tibetan" ? "tibetan" : "phrase-text-phonetics"}`}>
+                                                  {displayMode === "tibetan" ? v.tibetan : v.phonetics}
+                                                </span>
+                                                {showTranslation && v.translation && (
+                                                  <span className="phrase-inline-translation" dangerouslySetInnerHTML={renderTranslation(v.translation)} />
+                                                )}
+                                              </div>
+                                            )}
+                                          </div>
+                                        );
+                                      })}
+                                    </div>
+                                  </div>
+                                );
+                              }
+
+                              // Skip normal phrases already rendered inside a tara-stance-header group
+                              if (phrase.type === "normal") {
+                                for (let back = 1; back <= 4; back++) {
+                                  if (filteredPhrases[idx - back]?.type === "tara-stance-header") return null;
+                                }
+                              }
+
                               if (isRepeatBtn) {
                                 return (
                                   <div

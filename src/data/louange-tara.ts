@@ -85,9 +85,19 @@ export const louangeTara: PracticeText = {
       ],
     },
     {
-      id: "lt-1",
-      title: "1. Dreulma Nyourma Pamo - སྒྲོལ་མ་མྱུར་མ་དཔའ་མོ",
+      id: "lt-louanges",
+      title: "",
       phrases: [
+        // Louange 1
+        {
+          id: "lt-1-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "1. Dreulma Nyourma Pamo - སྒྲོལ་མ་མྱུར་མ་དཔའ་མོ",
+          words: [],
+          src: "/21Tara/Tara1.jpg",
+        },
         {
           id: "lt-1-1",
           type: "normal",
@@ -137,12 +147,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "ལས་ནི་བྱུང་མ།", phonetics: "lé ni djoung ma", translation: "apparue" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-2",
-      title: "2. Dreulma Okar Chen - སྒྲོལ་མ་འོད་དཀར་ཅན་",
-      phrases: [
+        // Louange 2
+        {
+          id: "lt-2-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "2. Dreulma Okar Chen - སྒྲོལ་མ་འོད་དཀར་ཅན་",
+          words: [],
+          src: "/21Tara/Tara2.jpg",
+        },
         {
           id: "lt-2-1",
           type: "normal",
@@ -195,12 +209,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "འབར་མ།", phonetics: "bar ma", translation: "celle qui flamboie" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-3",
-      title: "3. Dreulma Serdok Chen - སྒྲོལ་མ་གསེར་མདོག་ཅན་",
-      phrases: [
+        // Louange 3
+        {
+          id: "lt-3-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "3. Dreulma Serdok Chen - སྒྲོལ་མ་གསེར་མདོག་ཅན་",
+          words: [],
+          src: "/21Tara/Tara3.jpg",
+        },
         {
           id: "lt-3-1",
           type: "normal",
@@ -252,12 +270,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "Celle qui est l'essence même" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-4",
-      title: "4. Dreulma Deshin Shegpa Tsouktor Chen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
-      phrases: [
+        // Louange 4
+        {
+          id: "lt-4-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "4. Dreulma Deshin Shegpa Tsouktor Chen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
+          words: [],
+          src: "/21Tara/Tara4.jpg",
+        },
         {
           id: "lt-4-1",
           type: "normal",
@@ -307,12 +329,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "བསྟེན་མ།", phonetics: "ten ma", translation: "celle qui est vénérée" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-5",
-      title: "5. Dreulman Houngdra Drogma - སྒྲོལ་མ་ཧཱུྃ་སྒྲ་སྒྲོགས་མ་",
-      phrases: [
+        // Louange 5
+        {
+          id: "lt-5-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "5. Dreulman Houngdra Drogma - སྒྲོལ་མ་ཧཱུྃ་སྒྲ་སྒྲོགས་མ་",
+          words: [],
+          src: "/21Tara/Tara5.jpg",
+        },
         {
           id: "lt-5-1",
           type: "normal",
@@ -364,12 +390,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "ནུས་མ།", phonetics: "nu ma", translation: "celle qui a le pouvoir" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-6",
-      title: "6. Dreulam Djikten Soum Gyalma - སྒྲོལ་མ་འཇིག་རྟེན་གསུམ་རྒྱལ་མ་",
-      phrases: [
+        // Louange 6
+        {
+          id: "lt-6-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "6. Dreulam Djikten Soum Gyalma - སྒྲོལ་མ་འཇིག་རྟེན་གསུམ་རྒྱལ་མ་",
+          words: [],
+          src: "/21Tara/Tara6.jpg",
+        },
         {
           id: "lt-6-1",
           type: "normal",
@@ -422,12 +452,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "བསྟོད་མ།", phonetics: "teu ma", translation: "celle qui est louée" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-7",
-      title: "7. Dreulma Rabjoma - སྒྲོལ་མ་རབ་འཇོམས་མ་",
-      phrases: [
+        // Louange 7
+        {
+          id: "lt-7-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "7. Dreulma Rabjoma - སྒྲོལ་མ་རབ་འཇོམས་མ་",
+          words: [],
+          src: "/21Tara/Tara7.jpg",
+        },
         {
           id: "lt-7-1",
           type: "normal",
@@ -479,12 +513,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "འབར་མ།", phonetics: "bar ma", translation: "celle qui consume" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-8",
-      title: "8. Dreulma Dudjom Ouangtchoukma - སྒྲོལ་མ་བདུད་འཇོམས་དབང་ཕྱུག་མ་",
-      phrases: [
+        // Louange 8
+        {
+          id: "lt-8-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "8. Dreulma Dudjom Ouangtchoukma - སྒྲོལ་མ་བདུད་འཇོམས་དབང་ཕྱུག་མ་",
+          words: [],
+          src: "/21Tara/Tara8.jpg",
+        },
         {
           id: "lt-8-1",
           type: "normal",
@@ -536,12 +574,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "གསོད་མ།", phonetics: "seu ma", translation: "celle qui tue" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-9",
-      title: "9. Sengdong Nakyi Dreulma - སེང་ལྡེང་ནགས་ཀྱི་སྒྲོལ་མ་",
-      phrases: [
+        // Louange 9
+        {
+          id: "lt-9-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "9. Sengdong Nakyi Dreulma - སེང་ལྡེང་ནགས་ཀྱི་སྒྲོལ་མ་",
+          words: [],
+          src: "/21Tara/Tara9.jpg",
+        },
         {
           id: "lt-9-1",
           type: "normal",
@@ -595,12 +637,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "འཁྲུག་མ།", phonetics: "trouk ma", translation: "celle qui désintègre" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-10",
-      title: "10. Dreulma Nyangen Seldjéma - སྒྲོལ་མ་མྱ་ངན་སེལ་བྱེད་མ་",
-      phrases: [
+        // Louange 10
+        {
+          id: "lt-10-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "10. Dreulma Nyangen Seldjéma - སྒྲོལ་མ་མྱ་ངན་སེལ་བྱེད་མ་",
+          words: [],
+          src: "/21Tara/Tara10.jpg",
+        },
         {
           id: "lt-10-1",
           type: "normal",
@@ -650,12 +696,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "མཛད་མ།", phonetics: "dzé ma", translation: "celle qui assujettit" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-11",
-      title: "11. Dreulma Djikten Ouangduma - སྒྲོལ་མ་འཇིག་རྟེན་དབང་སྡུད་མ་",
-      phrases: [
+        // Louange 11
+        {
+          id: "lt-11-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "11. Dreulma Djikten Ouangduma - སྒྲོལ་མ་འཇིག་རྟེན་དབང་སྡུད་མ་",
+          words: [],
+          src: "/21Tara/Tara11.jpg",
+        },
         {
           id: "lt-11-1",
           type: "normal",
@@ -704,12 +754,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "རྣམ་པར་སྒྲོལ་མ།", phonetics: "nam par dreul ma", translation: "celle qui délivre" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-12",
-      title: "12. Dreulma Trashi Nangoua - སྒྲོལ་མ་བཀྲ་ཤིས་སྣང་བ་",
-      phrases: [
+        // Louange 12
+        {
+          id: "lt-12-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "12. Dreulma Trashi Nangoua - སྒྲོལ་མ་བཀྲ་ཤིས་སྣང་བ་",
+          words: [],
+          src: "/21Tara/Tara12.jpg",
+        },
         {
           id: "lt-12-1",
           type: "normal",
@@ -761,12 +815,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "མཛད་མ།", phonetics: "dzé ma", translation: "celle qui émet" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-13",
-      title: "13. Dreulma Yongsou Djéma - སྒྲོལ་མ་ཡོངས་སུ་སྨིན་བྱེད་མ་",
-      phrases: [
+        // Louange 13
+        {
+          id: "lt-13-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "13. Dreulma Yongsou Djéma - སྒྲོལ་མ་ཡོངས་སུ་སྨིན་བྱེད་མ་",
+          words: [],
+          src: "/21Tara/Tara13.jpg",
+        },
         {
           id: "lt-13-1",
           type: "normal",
@@ -819,12 +877,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "འཇོམས་མ།", phonetics: "djom ma", translation: "celle qui vainc" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-14",
-      title: "14. Dreulma Thronyer Chenma - སྒྲོལ་མ་ཁྲོ་གཉེར་ཅན་མ་",
-      phrases: [
+        // Louange 14
+        {
+          id: "lt-14-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "14. Dreulma Thronyer Chenma - སྒྲོལ་མ་ཁྲོ་གཉེར་ཅན་མ་",
+          words: [],
+          src: "/21Tara/Tara14.jpg",
+        },
         {
           id: "lt-14-1",
           type: "normal",
@@ -875,12 +937,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "འགེམས་མ།", phonetics: "guem ma", translation: "celle qui assujettit" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-15",
-      title: "15. Dreulma Shima Chenmo - སྒྲོལ་མ་ཞི་མ་ཆེན་མོ་",
-      phrases: [
+        // Louange 15
+        {
+          id: "lt-15-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "15. Dreulma Shima Chenmo - སྒྲོལ་མ་ཞི་མ་ཆེན་མོ་",
+          words: [],
+          src: "/21Tara/Tara15.jpg",
+        },
         {
           id: "lt-15-1",
           type: "normal",
@@ -933,12 +999,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle qui" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-16",
-      title: "16. Dreulma Chagjoma - སྒྲོལ་མ་ཆགས་འཇོམས་མ་",
-      phrases: [
+        // Louange 16
+        {
+          id: "lt-16-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "16. Dreulma Chagjoma - སྒྲོལ་མ་ཆགས་འཇོམས་མ་",
+          words: [],
+          src: "/21Tara/Tara16.jpg",
+        },
         {
           id: "lt-16-1",
           type: "normal",
@@ -990,12 +1060,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "སྒྲོལ་མ་ཉིད་མ།", phonetics: "dreul ma nyi ma", translation: "celle qui libère" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-17",
-      title: "17. Déwa Droupai Dreulma - བདེ་བ་སྒྲུབ་པའི་སྒྲོལ་མ་",
-      phrases: [
+        // Louange 17
+        {
+          id: "lt-17-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "17. Déwa Droupai Dreulma - བདེ་བ་སྒྲུབ་པའི་སྒྲོལ་མ་",
+          words: [],
+          src: "/21Tara/Tara17.jpg",
+        },
         {
           id: "lt-17-1",
           type: "normal",
@@ -1047,12 +1121,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle dont" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-18",
-      title: "18. Nampar Gyalwé Dreulma - རྣམ་པར་རྒྱལ་བའི་སྒྲོལ་མ་",
-      phrases: [
+        // Louange 18
+        {
+          id: "lt-18-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "18. Nampar Gyalwé Dreulma - རྣམ་པར་རྒྱལ་བའི་སྒྲོལ་མ་",
+          words: [],
+          src: "/21Tara/Tara18.jpg",
+        },
         {
           id: "lt-18-1",
           type: "normal",
@@ -1103,12 +1181,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui dissipe" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-19",
-      title: "19. Dreulma Doukgnel Seldjéma - སྒྲོལ་མ་སྡུ་བསྔལ་སེལ་བྱེད་མ་",
-      phrases: [
+        // Louange 19
+        {
+          id: "lt-19-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "19. Dreulma Doukgnel Seldjéma - སྒྲོལ་མ་སྡུ་བསྔལ་སེལ་བྱེད་མ་",
+          words: [],
+          src: "/21Tara/Tara19.jpg",
+        },
         {
           id: "lt-19-1",
           type: "normal",
@@ -1160,12 +1242,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui élimine" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-20",
-      title: "20. Dreulma Ngeudroup Djoungnéma - སྒྲོལ་མ་དངོས་གྲུབ་འབྱུང་གནས་མ་",
-      phrases: [
+        // Louange 20
+        {
+          id: "lt-20-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "20. Dreulma Ngeudroup Djoungnéma - སྒྲོལ་མ་དངོས་གྲུབ་འབྱུང་གནས་མ་",
+          words: [],
+          src: "/21Tara/Tara20.jpg",
+        },
         {
           id: "lt-20-1",
           type: "normal",
@@ -1218,12 +1304,16 @@ export const louangeTara: PracticeText = {
             { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui endigue" },
           ],
         },
-      ],
-    },
-    {
-      id: "lt-21",
-      title: "21. Dreulma Yongsou Dzokjéma - སྒྲོལ་མ་ཡོངས་སུ་རྫོགས་བྱེད་མ་",
-      phrases: [
+        // Louange 21
+        {
+          id: "lt-21-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "21. Dreulma Yongsou Dzokjéma - སྒྲོལ་མ་ཡོངས་སུ་རྫོགས་བྱེད་མ་",
+          words: [],
+          src: "/21Tara/Tara21.jpg",
+        },
         {
           id: "lt-21-1",
           type: "normal",
