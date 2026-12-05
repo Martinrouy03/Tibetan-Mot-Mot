@@ -9,6 +9,7 @@ interface UiState {
   tibetanFontSize: number;
   currentAudioSrc: string | null;
   audioPlayerVisible: boolean;
+  audioPlayerCollapsed: boolean;
   seekToTimestamp: number | null;
   breakdownTranslationAbove: boolean;
   lightMode: boolean;
@@ -30,6 +31,7 @@ const initialState: UiState = {
   tibetanFontSize: loadFromStorage('ui.tibetanFontSize', 21),
   currentAudioSrc: null,
   audioPlayerVisible: false,
+  audioPlayerCollapsed: false,
   seekToTimestamp: null,
   breakdownTranslationAbove: loadFromStorage('ui.breakdownTranslationAbove', true),
   lightMode: loadFromStorage('ui.lightMode', false),
@@ -63,6 +65,9 @@ const uiSlice = createSlice({
     toggleAudioPlayer(state) {
       state.audioPlayerVisible = !state.audioPlayerVisible;
     },
+    setAudioPlayerCollapsed(state, action: PayloadAction<boolean>) {
+      state.audioPlayerCollapsed = action.payload;
+    },
     setSeekToTimestamp(state, action: PayloadAction<number | null>) {
       state.seekToTimestamp = action.payload;
     },
@@ -79,5 +84,5 @@ const uiSlice = createSlice({
   },
 });
 
-export const { setDisplayMode, setInteractionMode, toggleTranslation, setSelectedPhrase, changeFontSize, setCurrentAudioSrc, toggleAudioPlayer, setSeekToTimestamp, toggleBreakdownPosition, toggleLightMode, setLanguage } = uiSlice.actions;
+export const { setDisplayMode, setInteractionMode, toggleTranslation, setSelectedPhrase, changeFontSize, setCurrentAudioSrc, toggleAudioPlayer, setAudioPlayerCollapsed, setSeekToTimestamp, toggleBreakdownPosition, toggleLightMode, setLanguage } = uiSlice.actions;
 export default uiSlice.reducer;

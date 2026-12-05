@@ -1,6 +1,6 @@
 import { useRef, useState, useEffect, useCallback } from 'react';
 import { useAppDispatch, useAppSelector } from '../store/hooks';
-import { setSeekToTimestamp } from '../store/uiSlice';
+import { setSeekToTimestamp, setAudioPlayerCollapsed } from '../store/uiSlice';
 import './AudioPlayer.css';
 
 interface AudioPlayerProps {
@@ -17,12 +17,14 @@ function formatTime(seconds: number): string {
 export default function AudioPlayer({ src }: AudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const pendingSeekRef = useRef<number | null>(null);
+  const lastScrollY = useRef(0);
   const dispatch = useAppDispatch();
   const seekToTimestamp = useAppSelector((s) => s.ui.seekToTimestamp);
   const [playing, setPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [loop, setLoop] = useState(false);
+  const collapsed = useAppSelector((s) => s.ui.audioPlayerCollapsed);
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -51,6 +53,23 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       audio.removeEventListener('ended', onEnded);
     };
   }, []);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const y = window.scrollY;
+      if (y > lastScrollY.current + 8) {
+        dispatch(setAudioPlayerCollapsed(true));
+      } else if (y < lastScrollY.current - 8) {
+        dispatch(setAudioPlayerCollapsed(false));
+      }
+      lastScrollY.current = y;
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      dispatch(setAudioPlayerCollapsed(false));
+    };
+  }, [dispatch]);
 
   useEffect(() => {
     if (seekToTimestamp === null) return;
@@ -119,37 +138,50 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   const remaining = duration > 0 ? duration - currentTime : 0;
 
   return (
-    <div className="audio-player">
-      <div
-        className="audio-progress-bar"
-        onClick={handleProgressClick}
-        onTouchStart={handleProgressTouch}
-        onTouchMove={handleProgressTouch}
-      >
-        <div className="audio-progress-fill" style={{ width: `${progress * 100}%` }} />
-      </div>
-      <div className="audio-controls">
-        <span className="audio-time">{formatTime(currentTime)}</span>
-        <div className="audio-center-controls">
-          <button className="audio-seek-btn" onClick={() => seek(-10)} aria-label="-10 secondes">−10s</button>
-          <button className="audio-play-btn" onClick={togglePlay} aria-label={playing ? 'Pause' : 'Lecture'}>
-            {playing
-              ? <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="5" y="4" width="4" height="16" rx="1"/><rect x="15" y="4" width="4" height="16" rx="1"/></svg>
-              : '▶'}
-          </button>
-          <button className="audio-stop-btn" onClick={stop} aria-label="Stop">
-            <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
-          </button>
-          <button className="audio-seek-btn" onClick={() => seek(10)} aria-label="+10 secondes">+10s</button>
-          <button
-            className={`audio-loop-btn${loop ? ' audio-loop-active' : ''}`}
-            onClick={toggleLoop}
-            aria-label="Lecture en boucle"
-          >⟳</button>
+    <>
+      <div className={`audio-player${collapsed ? ' audio-player-collapsed' : ''}`}>
+        <div
+          className="audio-progress-bar"
+          onClick={handleProgressClick}
+          onTouchStart={handleProgressTouch}
+          onTouchMove={handleProgressTouch}
+        >
+          <div className="audio-progress-fill" style={{ width: `${progress * 100}%` }} />
         </div>
-        <span className="audio-time">−{formatTime(remaining)}</span>
+        <div className="audio-controls">
+          <span className="audio-time">{formatTime(currentTime)}</span>
+          <div className="audio-center-controls">
+            <button className="audio-seek-btn" onClick={() => seek(-10)} aria-label="-10 secondes">−10s</button>
+            <button className="audio-play-btn" onClick={togglePlay} aria-label={playing ? 'Pause' : 'Lecture'}>
+              {playing
+                ? <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="5" y="4" width="4" height="16" rx="1"/><rect x="15" y="4" width="4" height="16" rx="1"/></svg>
+                : '▶'}
+            </button>
+            <button className="audio-stop-btn" onClick={stop} aria-label="Stop">
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+            </button>
+            <button className="audio-seek-btn" onClick={() => seek(10)} aria-label="+10 secondes">+10s</button>
+            <button
+              className={`audio-loop-btn${loop ? ' audio-loop-active' : ''}`}
+              onClick={toggleLoop}
+              aria-label="Lecture en boucle"
+            >⟳</button>
+          </div>
+          <span className="audio-time">−{formatTime(remaining)}</span>
+        </div>
+        <audio ref={audioRef} src={src} preload="metadata" />
       </div>
-      <audio ref={audioRef} src={src} preload="metadata" />
-    </div>
+
+      <button
+        className={`audio-mini-btn${playing ? ' audio-mini-playing' : ''}${collapsed ? ' audio-mini-visible' : ''}`}
+        onClick={togglePlay}
+        aria-label={playing ? 'Pause' : 'Lecture'}
+        tabIndex={collapsed ? 0 : -1}
+      >
+        {playing
+          ? <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="5" y="4" width="4" height="16" rx="1"/><rect x="15" y="4" width="4" height="16" rx="1"/></svg>
+          : '▶'}
+      </button>
+    </>
   );
 }

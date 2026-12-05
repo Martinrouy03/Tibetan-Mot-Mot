@@ -5,6 +5,7 @@ export const guruYogaShamarpa: PracticeText = {
   title: "Guru Yoga du 14ème Shamarpa",
   tibetanTitle: "བླ་མའི་རྣལ་འབྱོར།",
   thumbnail: "/shamarpa.jpg",
+  audioSrc: "/audio/GuruYoga_KSR14.mp3",
   sections: [
     {
       id: "gys-s1",

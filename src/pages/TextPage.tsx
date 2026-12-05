@@ -228,6 +228,9 @@ export default function TextPage() {
   const audioPlayerVisible = useAppSelector(
     (state) => state.ui.audioPlayerVisible,
   );
+  const audioPlayerCollapsed = useAppSelector(
+    (state) => state.ui.audioPlayerCollapsed,
+  );
   const tibetanFontSize = useAppSelector((state) => state.ui.tibetanFontSize);
 
   const [pemaKarpoCollapsed, setPemaKarpoCollapsed] = useState(false);
@@ -2047,7 +2050,7 @@ export default function TextPage() {
       </div>
       {interactionMode !== "scroll" && (
         <button
-          className={`phrase-scroll-btn${audioPlayerVisible ? " phrase-scroll-btn--audio" : ""}`}
+          className={`phrase-scroll-btn${audioPlayerVisible && !audioPlayerCollapsed ? " phrase-scroll-btn--audio" : ""}`}
           onClick={handleScrollNext}
           aria-label="Phrase suivante"
         >
