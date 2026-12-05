@@ -521,16 +521,40 @@ export default function TextPage() {
   const handleScrollNext = useCallback(() => {
     const viewportHeight = window.innerHeight;
 
-    // lt-tara-pair : sauter au prochain header de stance
+    // Louanges à Tara : avancer stance par stance (mantra racine + 21 stances)
     const taraPairs = Array.from(
       document.querySelectorAll<HTMLElement>(".lt-tara-pair"),
     );
     if (taraPairs.length > 0) {
+      const racine = document.getElementById("lt-mantra-racine");
+      const stances = racine ? [racine, ...taraPairs] : taraPairs;
       const headerHeight = (document.querySelector<HTMLElement>(".header") ?? document.querySelector<HTMLElement>("header"))?.offsetHeight ?? 0;
-      const next = taraPairs.find(el => el.getBoundingClientRect().top > headerHeight + 4);
+      const topLine = headerHeight + 4;
+      const margin = 30;
+
+      const current = stances.find((el) => {
+        const r = el.getBoundingClientRect();
+        return r.top <= topLine && r.bottom > topLine;
+      });
+      if (current) {
+        // Un défilement vers le bas de plus de 8px replie le lecteur audio
+        const playerH = audioPlayerVisible && !audioPlayerCollapsed
+          ? document.querySelector<HTMLElement>(".audio-player")?.offsetHeight ?? 0
+          : 0;
+        const bottom = current.getBoundingClientRect().bottom;
+        const visibleBottom = window.innerHeight - playerH;
+        const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+        if (bottom > visibleBottom + 2 && !atPageEnd) {
+          let delta = bottom - (window.innerHeight - margin);
+          if (delta <= 8) delta = bottom - (visibleBottom - margin);
+          window.scrollBy({ top: delta, behavior: "smooth" });
+          return;
+        }
+      }
+
+      const next = stances.find((el) => el.getBoundingClientRect().top > topLine);
       if (next) {
-        const targetY = window.scrollY + next.getBoundingClientRect().top - headerHeight;
-        window.scrollTo({ top: targetY, behavior: "smooth" });
+        window.scrollBy({ top: next.getBoundingClientRect().top - headerHeight, behavior: "smooth" });
         return;
       }
     }
@@ -600,7 +624,7 @@ export default function TextPage() {
         behavior: "smooth",
       });
     }
-  }, []);
+  }, [audioPlayerVisible, audioPlayerCollapsed]);
 
   return (
     <div className={hasSidebar ? "text-page-layout" : ""}>

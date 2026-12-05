@@ -19,7 +19,11 @@ function TextGrid({ texts }: { texts: PracticeText[] }) {
         <button
           key={text.id}
           className={`text-card${(text.thumbnail || text.thumbnails) ? ' text-card-with-thumbnail' : ''}${text.comingSoon ? ' text-card-coming-soon' : ''}`}
-          onClick={() => !text.comingSoon && navigate(`/text/${text.id}`)}
+          onClick={() => {
+            if (text.comingSoon) return;
+            window.scrollTo(0, 0);
+            navigate(`/text/${text.id}`);
+          }}
           disabled={text.comingSoon}
         >
           {text.thumbnail && (
