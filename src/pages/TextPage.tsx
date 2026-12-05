@@ -520,6 +520,9 @@ export default function TextPage() {
 
   const handleScrollNext = useCallback(() => {
     const viewportHeight = window.innerHeight;
+    const playerH = audioPlayerVisible && !audioPlayerCollapsed
+      ? document.querySelector<HTMLElement>(".audio-player")?.offsetHeight ?? 0
+      : 0;
 
     // Louanges à Tara : avancer stance par stance (mantra racine + 21 stances)
     const taraPairs = Array.from(
@@ -538,9 +541,6 @@ export default function TextPage() {
       });
       if (current) {
         // Un défilement vers le bas de plus de 8px replie le lecteur audio
-        const playerH = audioPlayerVisible && !audioPlayerCollapsed
-          ? document.querySelector<HTMLElement>(".audio-player")?.offsetHeight ?? 0
-          : 0;
         const bottom = current.getBoundingClientRect().bottom;
         const visibleBottom = window.innerHeight - playerH;
         const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
@@ -576,6 +576,18 @@ export default function TextPage() {
     );
     const miphamIdx = miphamEl ? hommageEls.indexOf(miphamEl) : -1;
     if (inHommage && miphamIdx >= 0 && currentHommageIdx <= miphamIdx) {
+      // Smartphone portrait : le bloc coupé en bas de l'écran remonte en haut
+      if (window.matchMedia("(max-width: 600px) and (orientation: portrait)").matches) {
+        const visibleBottom = viewportHeight - playerH;
+        const cut = hommageEls.find((el) => {
+          const r = el.getBoundingClientRect();
+          return r.bottom > visibleBottom + 2 && r.top > 4;
+        });
+        if (cut) {
+          window.scrollBy({ top: cut.getBoundingClientRect().top, behavior: "smooth" });
+          return;
+        }
+      }
       const next =
         hommageEls[currentHommageIdx + 1] ?? hommageEls[hommageEls.length - 1];
       window.scrollBy({
