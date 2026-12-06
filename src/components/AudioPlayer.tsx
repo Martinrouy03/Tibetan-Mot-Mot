@@ -18,6 +18,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const pendingSeekRef = useRef<number | null>(null);
   const lastScrollY = useRef(0);
+  const hideTimer = useRef<number | null>(null);
   const dispatch = useAppDispatch();
   const seekToTimestamp = useAppSelector((s) => s.ui.seekToTimestamp);
   const [playing, setPlaying] = useState(false);
@@ -26,13 +27,37 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   const [loop, setLoop] = useState(false);
   const collapsed = useAppSelector((s) => s.ui.audioPlayerCollapsed);
 
+  const clearHideTimer = useCallback(() => {
+    if (hideTimer.current !== null) {
+      clearTimeout(hideTimer.current);
+      hideTimer.current = null;
+    }
+  }, []);
+
+  const startHideTimer = useCallback(() => {
+    clearHideTimer();
+    hideTimer.current = window.setTimeout(() => {
+      hideTimer.current = null;
+      dispatch(setAudioPlayerCollapsed(true));
+    }, 3000);
+  }, [dispatch, clearHideTimer]);
+
+  const handlePlayerPointerDown = useCallback(() => {
+    if (hideTimer.current !== null) startHideTimer();
+  }, [startHideTimer]);
+
+  useEffect(() => clearHideTimer, [clearHideTimer]);
+
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
 
     const onTimeUpdate = () => setCurrentTime(audio.currentTime);
     const onDurationChange = () => setDuration(audio.duration);
-    const onEnded = () => setPlaying(false);
+    const onEnded = () => {
+      setPlaying(false);
+      clearHideTimer();
+    };
     const onLoadedMetadata = () => {
       setDuration(audio.duration);
       if (pendingSeekRef.current !== null) {
@@ -52,14 +77,16 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       audio.removeEventListener('loadedmetadata', onLoadedMetadata);
       audio.removeEventListener('ended', onEnded);
     };
-  }, []);
+  }, [clearHideTimer]);
 
   useEffect(() => {
     const handleScroll = () => {
       const y = window.scrollY;
       if (y > lastScrollY.current + 8) {
+        clearHideTimer();
         dispatch(setAudioPlayerCollapsed(true));
       } else if (y < lastScrollY.current - 8) {
+        clearHideTimer();
         dispatch(setAudioPlayerCollapsed(false));
       }
       lastScrollY.current = y;
@@ -69,7 +96,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       window.removeEventListener('scroll', handleScroll);
       dispatch(setAudioPlayerCollapsed(false));
     };
-  }, [dispatch]);
+  }, [dispatch, clearHideTimer]);
 
   useEffect(() => {
     if (seekToTimestamp === null) return;
@@ -103,7 +130,8 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     audio.pause();
     audio.currentTime = 0;
     setPlaying(false);
-  }, []);
+    clearHideTimer();
+  }, [clearHideTimer]);
 
   const togglePlay = useCallback(() => {
     const audio = audioRef.current;
@@ -111,11 +139,13 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     if (playing) {
       audio.pause();
       setPlaying(false);
+      clearHideTimer();
     } else {
       audio.play();
       setPlaying(true);
+      startHideTimer();
     }
-  }, [playing]);
+  }, [playing, clearHideTimer, startHideTimer]);
 
   const seekToX = useCallback((clientX: number, rect: DOMRect) => {
     const audio = audioRef.current;
@@ -139,7 +169,10 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
 
   return (
     <>
-      <div className={`audio-player${collapsed ? ' audio-player-collapsed' : ''}`}>
+      <div
+        className={`audio-player${collapsed ? ' audio-player-collapsed' : ''}`}
+        onPointerDown={handlePlayerPointerDown}
+      >
         <div
           className="audio-progress-bar"
           onClick={handleProgressClick}
