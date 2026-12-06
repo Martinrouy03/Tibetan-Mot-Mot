@@ -17,7 +17,7 @@
 .audio-mini-btn {
   position: fixed;
   bottom: max(1.5rem, calc(env(safe-area-inset-bottom) + 0.5rem));
-  right: max(4.5rem, calc(env(safe-area-inset-right) + 3.5rem));
+  left: max(1rem, calc(50vw - 400px - 44px - 1rem));
   width: 44px;
   height: 44px;
   box-sizing: border-box;
@@ -42,6 +42,24 @@
   opacity: 1;
   pointer-events: auto;
   transform: translateY(0);
+}
+
+/* Desktop avec sommaire : la marge gauche est occupée, retour à côté du bouton de défilement */
+body:has(.text-page-layout) .audio-mini-btn {
+  left: auto;
+  right: max(4.5rem, calc(env(safe-area-inset-right) + 3.5rem));
+}
+
+/* Mobile / tablette : dans le bandeau latéral, en bas */
+@media (max-width: 1024px) and (orientation: landscape), (max-width: 1100px) and (orientation: portrait) {
+  .audio-mini-btn,
+  body:has(.text-page-layout) .audio-mini-btn {
+    left: calc((2.5rem - 34px) / 2);
+    right: auto;
+    width: 34px;
+    height: 34px;
+    font-size: 0.95rem;
+  }
 }
 
 .audio-mini-btn:hover {

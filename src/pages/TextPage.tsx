@@ -24,6 +24,23 @@ import type { DisplayMode, InteractionMode } from "../types";
 import PhraseBreakdown from "../components/PhraseBreakdown";
 import "./TextPage.css";
 
+const TARA_COUNT_KEY = "lt.recitations";
+
+// La journée de récitation commence à 4h du matin
+function recitationDay(): string {
+  const d = new Date(Date.now() - 4 * 3600 * 1000);
+  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+}
+
+function loadTaraCount(): number {
+  try {
+    const v = JSON.parse(localStorage.getItem(TARA_COUNT_KEY) ?? "null");
+    return v && v.day === recitationDay() ? v.count : 0;
+  } catch {
+    return 0;
+  }
+}
+
 const VIDEO_PLAYER_IDS = new Set([
   "ch-vis-anim", "ch-en-visu-anim", "ch-kibi-en-visu-anim",
   "ch-pk-img", "ch-en-pk-img", "ch-kibi-en-mantra-img",
@@ -231,6 +248,38 @@ export default function TextPage() {
   const audioPlayerCollapsed = useAppSelector(
     (state) => state.ui.audioPlayerCollapsed,
   );
+  const [taraCount, setTaraCount] = useState(loadTaraCount);
+
+  useEffect(() => {
+    const refresh = () => setTaraCount(loadTaraCount());
+    document.addEventListener("visibilitychange", refresh);
+    return () => document.removeEventListener("visibilitychange", refresh);
+  }, []);
+
+  const saveTaraCount = (count: number) => {
+    localStorage.setItem(TARA_COUNT_KEY, JSON.stringify({ day: recitationDay(), count }));
+    setTaraCount(count);
+  };
+  const incrementTaraCount = () => saveTaraCount(loadTaraCount() + 1);
+
+  const counterPressTimer = useRef<number | null>(null);
+  const [counterPressing, setCounterPressing] = useState(false);
+  const startCounterPress = () => {
+    setCounterPressing(true);
+    counterPressTimer.current = window.setTimeout(() => {
+      counterPressTimer.current = null;
+      setCounterPressing(false);
+      saveTaraCount(Math.max(0, loadTaraCount() - 1));
+      navigator.vibrate?.(30);
+    }, 600);
+  };
+  const cancelCounterPress = () => {
+    if (counterPressTimer.current !== null) {
+      clearTimeout(counterPressTimer.current);
+      counterPressTimer.current = null;
+    }
+    setCounterPressing(false);
+  };
   const tibetanFontSize = useAppSelector((state) => state.ui.tibetanFontSize);
 
   const [pemaKarpoCollapsed, setPemaKarpoCollapsed] = useState(false);
@@ -1962,6 +2011,7 @@ export default function TextPage() {
                   <button
                     className="scroll-top-btn"
                     onClick={() => {
+                      incrementTaraCount();
                       phraseRefs.current
                         .get("lt-intro-1")
                         ?.scrollIntoView({ behavior: "instant", block: "center" });
@@ -2084,6 +2134,20 @@ export default function TextPage() {
           )}
         </div>
       </div>
+      {textId === "louange-tara" && (
+        <div
+          className={`recitation-counter${counterPressing ? " recitation-counter--pressing" : ""}`}
+          aria-label={`${taraCount} récitations aujourd'hui (appui long pour retirer 1)`}
+          title="Appui long pour retirer 1"
+          onPointerDown={startCounterPress}
+          onPointerUp={cancelCounterPress}
+          onPointerLeave={cancelCounterPress}
+          onPointerCancel={cancelCounterPress}
+          onContextMenu={(e) => e.preventDefault()}
+        >
+          {taraCount}
+        </div>
+      )}
       {interactionMode !== "scroll" && (
         <button
           className={`phrase-scroll-btn${audioPlayerVisible && !audioPlayerCollapsed ? " phrase-scroll-btn--audio" : ""}`}
