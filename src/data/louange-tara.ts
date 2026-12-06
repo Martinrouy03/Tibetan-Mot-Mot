@@ -16,13 +16,26 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཨོཾ་རྗེ་བཙུན་མ་འཕགས་མ་སྒྲོལ་མ་ལ་ཕྱག་འཚལ་ལོ།",
           phonetics: "om / djé tsun ma / pak ma / dreul ma la / tcha tsel lo",
-          translation: "OM. Je rends hommage à la très vénérable et noble Libératrice.",
+          translation:
+            "OM. Je rends hommage à la très vénérable et noble Libératrice.",
           words: [
             { tibetan: "ཨོཾ་", phonetics: "om", translation: "OM" },
-            { tibetan: "རྗེ་བཙུན་མ་", phonetics: "djé tsun ma", translation: "très vénérable" },
+            {
+              tibetan: "རྗེ་བཙུན་མ་",
+              phonetics: "djé tsun ma",
+              translation: "très vénérable",
+            },
             { tibetan: "འཕགས་མ་", phonetics: "pak ma", translation: "noble" },
-            { tibetan: "སྒྲོལ་མ་ལ་", phonetics: "dreul ma la", translation: "à la Libératrice" },
-            { tibetan: "ཕྱག་འཚལ་ལོ།", phonetics: "tcha tsel lo", translation: "je rends hommage" },
+            {
+              tibetan: "སྒྲོལ་མ་ལ་",
+              phonetics: "dreul ma la",
+              translation: "à la Libératrice",
+            },
+            {
+              tibetan: "ཕྱག་འཚལ་ལོ།",
+              phonetics: "tcha tsel lo",
+              translation: "je rends hommage",
+            },
           ],
         },
       ],
@@ -38,10 +51,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / ta ré / nyour ma / pa mo",
           translation: "Je rends hommage à Taré, la prompte et courageuse",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
             { tibetan: "ཏཱ་རེ་", phonetics: "ta ré", translation: "Taré" },
-            { tibetan: "མྱུར་མ་", phonetics: "nyour ma", translation: "prompte" },
-            { tibetan: "དཔའ་མོ།", phonetics: "pa mo", translation: "courageuse" },
+            {
+              tibetan: "མྱུར་མ་",
+              phonetics: "nyour ma",
+              translation: "prompte",
+            },
+            {
+              tibetan: "དཔའ་མོ།",
+              phonetics: "pa mo",
+              translation: "courageuse",
+            },
           ],
         },
         {
@@ -51,7 +76,11 @@ export const louangeTara: PracticeText = {
           phonetics: "tutta ra yi / djik pa / sel ma",
           translation: "qui par TUTTARA dissipe toute peur,",
           words: [
-            { tibetan: "ཏུཏྟཱ་ར་ཡིས་", phonetics: "tutta ra yi", translation: "par TUTTARA" },
+            {
+              tibetan: "ཏུཏྟཱ་ར་ཡིས་",
+              phonetics: "tutta ra yi",
+              translation: "par TUTTARA",
+            },
             { tibetan: "འཇིགས་པ་", phonetics: "djik pa", translation: "peur" },
             { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "dissipe" },
           ],
@@ -63,10 +92,26 @@ export const louangeTara: PracticeText = {
           phonetics: "tou ré / teun kun / djin peï / dreul ma",
           translation: "par Touré libère et accorde tous les bienfaits,",
           words: [
-            { tibetan: "ཏུ་རེས་", phonetics: "tou ré", translation: "par Touré" },
-            { tibetan: "དོན་ཀུན་", phonetics: "teun kun", translation: "tous les bienfaits" },
-            { tibetan: "སྦྱིན་པའི་", phonetics: "djin peï", translation: "accorde" },
-            { tibetan: "སྒྲོལ་མ།", phonetics: "dreul ma", translation: "libère" },
+            {
+              tibetan: "ཏུ་རེས་",
+              phonetics: "tou ré",
+              translation: "par Touré",
+            },
+            {
+              tibetan: "དོན་ཀུན་",
+              phonetics: "teun kun",
+              translation: "tous les bienfaits",
+            },
+            {
+              tibetan: "སྦྱིན་པའི་",
+              phonetics: "djin peï",
+              translation: "accorde",
+            },
+            {
+              tibetan: "སྒྲོལ་མ།",
+              phonetics: "dreul ma",
+              translation: "libère",
+            },
           ],
         },
         {
@@ -76,10 +121,18 @@ export const louangeTara: PracticeText = {
           phonetics: "so heï / yi gué / kyeu la / du to",
           translation: "et par SOHA je rends complètement hommage.",
           words: [
-            { tibetan: "སྭཱ་ཧཱའི་", phonetics: "so heï", translation: "par SOHA" },
+            {
+              tibetan: "སྭཱ་ཧཱའི་",
+              phonetics: "so heï",
+              translation: "par SOHA",
+            },
             { tibetan: "ཡི་གེ་", phonetics: "yi gué", translation: "syllabe" },
             { tibetan: "ཁྱོད་ལ་", phonetics: "kyeu la", translation: "à toi" },
-            { tibetan: "འདུད་དོ།", phonetics: "du to", translation: "je rends hommage" },
+            {
+              tibetan: "འདུད་དོ།",
+              phonetics: "du to",
+              translation: "je rends hommage",
+            },
           ],
         },
       ],
@@ -103,12 +156,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་སྒྲོལ་མ་མྱུར་མ་དཔའ་མོ།",
           phonetics: "tcha tsel / dreul ma / nyour ma / pa mo",
-          translation: "Je rends hommage à la Libératrice, prompte et courageuse",
+          translation:
+            "Je rends hommage à la Libératrice, prompte et courageuse",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "སྒྲོལ་མ་", phonetics: "dreul ma", translation: "Libératrice" },
-            { tibetan: "མྱུར་མ་", phonetics: "nyour ma", translation: "prompte" },
-            { tibetan: "དཔའ་མོ།", phonetics: "pa mo", translation: "courageuse" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "སྒྲོལ་མ་",
+              phonetics: "dreul ma",
+              translation: "Libératrice",
+            },
+            {
+              tibetan: "མྱུར་མ་",
+              phonetics: "nyour ma",
+              translation: "prompte",
+            },
+            {
+              tibetan: "དཔའ་མོ།",
+              phonetics: "pa mo",
+              translation: "courageuse",
+            },
           ],
         },
         {
@@ -118,10 +188,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tchen ni / ké tchik / lok tang / dra ma",
           translation: "dont l'œil est instantané comme l'éclair,",
           words: [
-            { tibetan: "སྤྱན་ནི་", phonetics: "tchen ni", translation: "dont l'œil" },
-            { tibetan: "སྐད་ཅིག་", phonetics: "ké tchik", translation: "instantané" },
-            { tibetan: "གློག་དང་", phonetics: "lok tang", translation: "comme l'éclair" },
-            { tibetan: "འདྲ་མ།", phonetics: "dra ma", translation: "semblable" },
+            {
+              tibetan: "སྤྱན་ནི་",
+              phonetics: "tchen ni",
+              translation: "dont l'œil",
+            },
+            {
+              tibetan: "སྐད་ཅིག་",
+              phonetics: "ké tchik",
+              translation: "instantané",
+            },
+            {
+              tibetan: "གློག་དང་",
+              phonetics: "lok tang",
+              translation: "l'éclair",
+            },
+            { tibetan: "འདྲ་མ།", phonetics: "dra ma", translation: "comme" },
           ],
         },
         {
@@ -131,8 +213,16 @@ export const louangeTara: PracticeText = {
           phonetics: "djik ten soum gueun / tchou kyé chal gyi",
           translation: "issue des larmes du protecteur des trois mondes,",
           words: [
-            { tibetan: "འཇིག་རྟེན་གསུམ་མགོན་", phonetics: "djik ten soum gueun", translation: "protecteur des trois mondes" },
-            { tibetan: "ཆུ་སྐྱེས་ཞལ་གྱི།", phonetics: "tchou kyé chal gyi", translation: "née des larmes" },
+            {
+              tibetan: "འཇིག་རྟེན་གསུམ་མགོན་",
+              phonetics: "djik ten soum gueun",
+              translation: "du protecteur des trois mondes",
+            },
+            {
+              tibetan: "ཆུ་སྐྱེས་ཞལ་གྱི།",
+              phonetics: "tchou kyé chal gyi",
+              translation: "issue des larmes",
+            },
           ],
         },
         {
@@ -142,9 +232,21 @@ export const louangeTara: PracticeText = {
           phonetics: "gué sar / djé oua / lé ni djoung ma",
           translation: "apparue des étamines ouvertes de la fleur.",
           words: [
-            { tibetan: "གེ་སར་", phonetics: "gué sar", translation: "étamines" },
-            { tibetan: "བྱེ་བ་", phonetics: "djé oua", translation: "ouvertes" },
-            { tibetan: "ལས་ནི་བྱུང་མ།", phonetics: "lé ni djoung ma", translation: "apparue" },
+            {
+              tibetan: "གེ་སར་",
+              phonetics: "gué sar",
+              translation: "étamines",
+            },
+            {
+              tibetan: "བྱེ་བ་",
+              phonetics: "djé oua",
+              translation: "ouvertes",
+            },
+            {
+              tibetan: "ལས་ནི་བྱུང་མ།",
+              phonetics: "lé ni djoung ma",
+              translation: "apparue",
+            },
           ],
         },
         // Louange 2
@@ -164,10 +266,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / teun keï / da oua / kun tou",
           translation: "Je rends hommage à celle dont le visage est semblable",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "སྟོན་ཀའི་", phonetics: "teun keï", translation: "d'automne" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "སྟོན་ཀའི་",
+              phonetics: "teun keï",
+              translation: "d'automne",
+            },
             { tibetan: "ཟླ་བ་", phonetics: "da oua", translation: "lunes" },
-            { tibetan: "ཀུན་ཏུ།", phonetics: "kun tou", translation: "entièrement" },
+            {
+              tibetan: "ཀུན་ཏུ།",
+              phonetics: "kun tou",
+              translation: "entièrement",
+            },
           ],
         },
         {
@@ -175,11 +289,20 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "གང་བ་བརྒྱ་ནི་བརྩེགས་པའི་ཞལ་མ།",
           phonetics: "kang oua / gya ni / tsek peï / chal ma",
-          translation: "à l'amoncellement d'une centaine de lunes d'automne parfaitement pleines qui,",
+          translation:
+            "à l'amoncellement d'une centaine de lunes d'automne parfaitement pleines qui,",
           words: [
             { tibetan: "གང་བ་", phonetics: "kang oua", translation: "pleines" },
-            { tibetan: "བརྒྱ་ནི་", phonetics: "gya ni", translation: "centaine" },
-            { tibetan: "བརྩེགས་པའི་", phonetics: "tsek peï", translation: "amoncellement" },
+            {
+              tibetan: "བརྒྱ་ནི་",
+              phonetics: "gya ni",
+              translation: "centaine",
+            },
+            {
+              tibetan: "བརྩེགས་པའི་",
+              phonetics: "tsek peï",
+              translation: "amoncellement",
+            },
             { tibetan: "ཞལ་མ།", phonetics: "chal ma", translation: "visage" },
           ],
         },
@@ -191,9 +314,21 @@ export const louangeTara: PracticeText = {
           translation: "brillant de la lumière de mille étoiles,",
           words: [
             { tibetan: "སྐར་མ་", phonetics: "kar ma", translation: "étoiles" },
-            { tibetan: "སྟོང་ཕྲག་", phonetics: "tong trak", translation: "mille" },
-            { tibetan: "ཚོགས་པ་", phonetics: "tsok pa", translation: "rassemblées" },
-            { tibetan: "རྣམས་ཀྱིས།", phonetics: "nam kyi", translation: "lumière" },
+            {
+              tibetan: "སྟོང་ཕྲག་",
+              phonetics: "tong trak",
+              translation: "mille",
+            },
+            {
+              tibetan: "ཚོགས་པ་",
+              phonetics: "tsok pa",
+              translation: "rassemblées",
+            },
+            {
+              tibetan: "རྣམས་ཀྱིས།",
+              phonetics: "nam kyi",
+              translation: "lumière",
+            },
           ],
         },
         {
@@ -203,10 +338,26 @@ export const louangeTara: PracticeText = {
           phonetics: "rap tou / tché oueï / eu rap / bar ma",
           translation: "illumine complètement.",
           words: [
-            { tibetan: "རབ་ཏུ་", phonetics: "rap tou", translation: "complètement" },
-            { tibetan: "ཕྱེ་བའི་", phonetics: "tché oueï", translation: "illumine" },
-            { tibetan: "འོད་རབ་", phonetics: "eu rap", translation: "lumière intense" },
-            { tibetan: "འབར་མ།", phonetics: "bar ma", translation: "celle qui flamboie" },
+            {
+              tibetan: "རབ་ཏུ་",
+              phonetics: "rap tou",
+              translation: "complètement",
+            },
+            {
+              tibetan: "ཕྱེ་བའི་",
+              phonetics: "tché oueï",
+              translation: "illumine",
+            },
+            {
+              tibetan: "འོད་རབ་",
+              phonetics: "eu rap",
+              translation: "lumière intense",
+            },
+            {
+              tibetan: "འབར་མ།",
+              phonetics: "bar ma",
+              translation: "celle qui flamboie",
+            },
           ],
         },
         // Louange 3
@@ -226,9 +377,21 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / ser gno / tchou né kyé kyi",
           translation: "Je rends hommage à celle qui est dorée et bleue,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "གསེར་སྔོ་", phonetics: "ser gno", translation: "dorée et bleue" },
-            { tibetan: "ཆུ་ནས་སྐྱེས་ཀྱི།", phonetics: "tchou né kyé kyi", translation: "née de l'eau" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "གསེར་སྔོ་",
+              phonetics: "ser gno",
+              translation: "dorée et bleue",
+            },
+            {
+              tibetan: "ཆུ་ནས་སྐྱེས་ཀྱི།",
+              phonetics: "tchou né kyé kyi",
+              translation: "née de l'eau",
+            },
           ],
         },
         {
@@ -236,11 +399,20 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "པདྨས་ཕྱག་ནི་རྣམ་པར་བརྒྱན་མ།",
           phonetics: "pé mé / tcha ni / nam par / gyen ma",
-          translation: "dont la main est parfaitement ornée du lotus né de l'eau,",
+          translation:
+            "dont la main est parfaitement ornée du lotus né de l'eau,",
           words: [
             { tibetan: "པདྨས་", phonetics: "pé mé", translation: "d'un lotus" },
-            { tibetan: "ཕྱག་ནི་", phonetics: "tcha ni", translation: "sa main" },
-            { tibetan: "རྣམ་པར་", phonetics: "nam par", translation: "parfaitement" },
+            {
+              tibetan: "ཕྱག་ནི་",
+              phonetics: "tcha ni",
+              translation: "sa main",
+            },
+            {
+              tibetan: "རྣམ་པར་",
+              phonetics: "nam par",
+              translation: "parfaitement",
+            },
             { tibetan: "བརྒྱན་མ།", phonetics: "gyen ma", translation: "ornée" },
           ],
         },
@@ -249,12 +421,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "སྦྱིན་པ་བརྩོན་འགྲུས་དཀའ་ཐུབ་ཞི་བ།",
           phonetics: "djin pa / tseun dru / ka thoup / chi oua",
-          translation: "à celle qui est l'essence du domaine d'activité de la générosité, de l'ardeur enthousiaste, de l'ascèse, de la pacification,",
+          translation:
+            "à celle qui est l'essence du domaine d'activité de la générosité, de l'ardeur enthousiaste, de l'ascèse, de la pacification,",
           words: [
-            { tibetan: "སྦྱིན་པ་", phonetics: "djin pa", translation: "générosité" },
-            { tibetan: "བརྩོན་འགྲུས་", phonetics: "tseun dru", translation: "ardeur enthousiaste" },
-            { tibetan: "དཀའ་ཐུབ་", phonetics: "ka thoup", translation: "ascèse" },
-            { tibetan: "ཞི་བ།", phonetics: "chi oua", translation: "pacification" },
+            {
+              tibetan: "སྦྱིན་པ་",
+              phonetics: "djin pa",
+              translation: "générosité",
+            },
+            {
+              tibetan: "བརྩོན་འགྲུས་",
+              phonetics: "tseun dru",
+              translation: "ardeur enthousiaste",
+            },
+            {
+              tibetan: "དཀའ་ཐུབ་",
+              phonetics: "ka thoup",
+              translation: "ascèse",
+            },
+            {
+              tibetan: "ཞི་བ།",
+              phonetics: "chi oua",
+              translation: "pacification",
+            },
           ],
         },
         {
@@ -264,10 +453,26 @@ export const louangeTara: PracticeText = {
           phonetics: "zeu pa / sam ten / tcheu yul / nyi ma",
           translation: "de la patience et de la stabilité méditative.",
           words: [
-            { tibetan: "བཟོད་པ་", phonetics: "zeu pa", translation: "patience" },
-            { tibetan: "བསམ་གཏན་", phonetics: "sam ten", translation: "stabilité méditative" },
-            { tibetan: "སྤྱོད་ཡུལ་", phonetics: "tcheu yul", translation: "domaine d'activité" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "Celle qui est l'essence même" },
+            {
+              tibetan: "བཟོད་པ་",
+              phonetics: "zeu pa",
+              translation: "patience",
+            },
+            {
+              tibetan: "བསམ་གཏན་",
+              phonetics: "sam ten",
+              translation: "stabilité méditative",
+            },
+            {
+              tibetan: "སྤྱོད་ཡུལ་",
+              phonetics: "tcheu yul",
+              translation: "domaine d'activité",
+            },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "Celle qui est l'essence même",
+            },
           ],
         },
         // Louange 4
@@ -276,7 +481,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "4. Dreulma Deshin Shegpa Tsouktor Chen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
+          translation:
+            "4. Dreulma Deshin Shegpa Tsouktor Chen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
           words: [],
           src: "/21Tara/Tara4.jpg",
         },
@@ -285,11 +491,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་དེ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར།",
           phonetics: "tcha tsel / té chin shek peï / tsouk tor",
-          translation: "Je rends hommage à celle qui est l'ouchnicha des tathagata,",
+          translation:
+            "Je rends hommage à celle qui est l'ouchnicha des tathagata,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "དེ་བཞིན་གཤེགས་པའི་", phonetics: "té chin shek peï", translation: "des tathagata" },
-            { tibetan: "གཙུག་ཏོར།", phonetics: "tsouk tor", translation: "l'ouchnicha" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "དེ་བཞིན་གཤེགས་པའི་",
+              phonetics: "té chin shek peï",
+              translation: "des tathagata",
+            },
+            {
+              tibetan: "གཙུག་ཏོར།",
+              phonetics: "tsouk tor",
+              translation: "l'ouchnicha",
+            },
           ],
         },
         {
@@ -299,10 +518,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tha yé / nam par / gyal ouar / tcheu ma",
           translation: "qui manifeste la victoire totale et universelle,",
           words: [
-            { tibetan: "མཐའ་ཡས་", phonetics: "tha yé", translation: "universelle" },
+            {
+              tibetan: "མཐའ་ཡས་",
+              phonetics: "tha yé",
+              translation: "universelle",
+            },
             { tibetan: "རྣམ་པར་", phonetics: "nam par", translation: "totale" },
-            { tibetan: "རྒྱལ་བར་", phonetics: "gyal ouar", translation: "la victoire" },
-            { tibetan: "སྤྱོད་མ།", phonetics: "tcheu ma", translation: "celle qui manifeste" },
+            {
+              tibetan: "རྒྱལ་བར་",
+              phonetics: "gyal ouar",
+              translation: "la victoire",
+            },
+            {
+              tibetan: "སྤྱོད་མ།",
+              phonetics: "tcheu ma",
+              translation: "celle qui manifeste",
+            },
           ],
         },
         {
@@ -310,11 +541,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "མ་ལུས་ཕ་རོལ་ཕྱིན་པ་ཐོབ་པའི།",
           phonetics: "ma lu / pa reul tchin pa / thop peï",
-          translation: "celle qui est extrêmement vénérée par les fils des vainqueurs",
+          translation:
+            "celle qui est extrêmement vénérée par les fils des vainqueurs",
           words: [
-            { tibetan: "མ་ལུས་", phonetics: "ma lu", translation: "sans exception" },
-            { tibetan: "ཕ་རོལ་ཕྱིན་པ་", phonetics: "pa reul tchin pa", translation: "les paramita" },
-            { tibetan: "ཐོབ་པའི།", phonetics: "thop peï", translation: "qui ont réalisé" },
+            {
+              tibetan: "མ་ལུས་",
+              phonetics: "ma lu",
+              translation: "sans exception",
+            },
+            {
+              tibetan: "ཕ་རོལ་ཕྱིན་པ་",
+              phonetics: "pa reul tchin pa",
+              translation: "les paramita",
+            },
+            {
+              tibetan: "ཐོབ་པའི།",
+              phonetics: "thop peï",
+              translation: "qui ont réalisé",
+            },
           ],
         },
         {
@@ -324,9 +568,21 @@ export const louangeTara: PracticeText = {
           phonetics: "gyal oueï sé kyi / shin tou / ten ma",
           translation: "qui ont réalisé toutes les paramita sans exception.",
           words: [
-            { tibetan: "རྒྱལ་བའི་སྲས་ཀྱིས་", phonetics: "gyal oueï sé kyi", translation: "les fils des vainqueurs" },
-            { tibetan: "ཤིན་ཏུ་", phonetics: "shin tou", translation: "extrêmement" },
-            { tibetan: "བསྟེན་མ།", phonetics: "ten ma", translation: "celle qui est vénérée" },
+            {
+              tibetan: "རྒྱལ་བའི་སྲས་ཀྱིས་",
+              phonetics: "gyal oueï sé kyi",
+              translation: "les fils des vainqueurs",
+            },
+            {
+              tibetan: "ཤིན་ཏུ་",
+              phonetics: "shin tou",
+              translation: "extrêmement",
+            },
+            {
+              tibetan: "བསྟེན་མ།",
+              phonetics: "ten ma",
+              translation: "celle qui est vénérée",
+            },
           ],
         },
         // Louange 5
@@ -335,7 +591,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "5. Dreulman Houngdra Drogma - སྒྲོལ་མ་ཧཱུྃ་སྒྲ་སྒྲོགས་མ་",
+          translation:
+            "5. Dreulman Houngdra Drogma - སྒྲོལ་མ་ཧཱུྃ་སྒྲ་སྒྲོགས་མ་",
           words: [],
           src: "/21Tara/Tara5.jpg",
         },
@@ -344,12 +601,21 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ཏུཏྟཱ་ར་ཧཱུྃ་ཡི་གེས།",
           phonetics: "tcha tsel / tutta / ra houng / yi gué",
-          translation: "Je rends hommage à celle qui par les syllabes TUTTARA et HOUNG",
+          translation:
+            "Je rends hommage à celle qui par les syllabes TUTTARA et HOUNG",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
             { tibetan: "ཏུཏྟཱ་ར་", phonetics: "tutta", translation: "TUTTARA" },
             { tibetan: "ཧཱུྃ་", phonetics: "ra houng", translation: "HOUNG" },
-            { tibetan: "ཡི་གེས།", phonetics: "yi gué", translation: "par les syllabes" },
+            {
+              tibetan: "ཡི་གེས།",
+              phonetics: "yi gué",
+              translation: "par les syllabes",
+            },
           ],
         },
         {
@@ -357,12 +623,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "འདོད་དང་ཕྱོགས་དང་ནམ་མཁའ་གང་མ།",
           phonetics: "deu tang / tcho tang / nam kha / kang ma",
-          translation: "emplit les sphères du désir, des directions et de l'espace,",
+          translation:
+            "emplit les sphères du désir, des directions et de l'espace,",
           words: [
-            { tibetan: "འདོད་དང་", phonetics: "deu tang", translation: "du désir" },
-            { tibetan: "ཕྱོགས་དང་", phonetics: "tcho tang", translation: "des directions" },
-            { tibetan: "ནམ་མཁའ་", phonetics: "nam kha", translation: "de l'espace" },
-            { tibetan: "གང་མ།", phonetics: "kang ma", translation: "celle qui emplit" },
+            {
+              tibetan: "འདོད་དང་",
+              phonetics: "deu tang",
+              translation: "du désir",
+            },
+            {
+              tibetan: "ཕྱོགས་དང་",
+              phonetics: "tcho tang",
+              translation: "des directions",
+            },
+            {
+              tibetan: "ནམ་མཁའ་",
+              phonetics: "nam kha",
+              translation: "de l'espace",
+            },
+            {
+              tibetan: "གང་མ།",
+              phonetics: "kang ma",
+              translation: "celle qui emplit",
+            },
           ],
         },
         {
@@ -372,10 +655,22 @@ export const louangeTara: PracticeText = {
           phonetics: "djik ten / dun po / chap kyi / nen té",
           translation: "à celle qui règne sur les sept mondes",
           words: [
-            { tibetan: "འཇིག་རྟེན་", phonetics: "djik ten", translation: "les mondes" },
+            {
+              tibetan: "འཇིག་རྟེན་",
+              phonetics: "djik ten",
+              translation: "les mondes",
+            },
             { tibetan: "བདུན་པོ་", phonetics: "dun po", translation: "sept" },
-            { tibetan: "ཞབས་ཀྱིས་", phonetics: "chap kyi", translation: "sous ses pieds" },
-            { tibetan: "མནན་ཏེ།", phonetics: "nen té", translation: "celle qui règne" },
+            {
+              tibetan: "ཞབས་ཀྱིས་",
+              phonetics: "chap kyi",
+              translation: "sous ses pieds",
+            },
+            {
+              tibetan: "མནན་ཏེ།",
+              phonetics: "nen té",
+              translation: "celle qui règne",
+            },
           ],
         },
         {
@@ -383,11 +678,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ལུས་པ་མེད་པར་འགུགས་པར་ནུས་མ།",
           phonetics: "lu pa / mé par / gouk par / nu ma",
-          translation: "et qui a le pouvoir d'attirer à elle tous les êtres sans exception.",
+          translation:
+            "et qui a le pouvoir d'attirer à elle [tous les êtres] sans exception.",
           words: [
-            { tibetan: "ལུས་པ་མེད་པར་", phonetics: "lu pa mé par", translation: "sans exception" },
-            { tibetan: "འགུགས་པར་", phonetics: "gouk par", translation: "d'attirer" },
-            { tibetan: "ནུས་མ།", phonetics: "nu ma", translation: "celle qui a le pouvoir" },
+            {
+              tibetan: "ལུས་པ་མེད་པར་",
+              phonetics: "lu pa mé par",
+              translation: "sans exception",
+            },
+            {
+              tibetan: "འགུགས་པར་",
+              phonetics: "gouk par",
+              translation: "d'attirer",
+            },
+            {
+              tibetan: "ནུས་མ།",
+              phonetics: "nu ma",
+              translation: "celle qui a le pouvoir",
+            },
           ],
         },
         // Louange 6
@@ -396,7 +704,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "6. Dreulam Djikten Soum Gyalma - སྒྲོལ་མ་འཇིག་རྟེན་གསུམ་རྒྱལ་མ་",
+          translation:
+            "6. Dreulam Djikten Soum Gyalma - སྒྲོལ་མ་འཇིག་རྟེན་གསུམ་རྒྱལ་མ་",
           words: [],
           src: "/21Tara/Tara6.jpg",
         },
@@ -407,8 +716,16 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / gya djin / mé la / tsang pa",
           translation: "Je rends hommage à celle qui est l'objet",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "བརྒྱ་བྱིན་", phonetics: "gya djin", translation: "Indra" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "བརྒྱ་བྱིན་",
+              phonetics: "gya djin",
+              translation: "Indra",
+            },
             { tibetan: "མེ་ལྷ་", phonetics: "mé la", translation: "Agni" },
             { tibetan: "ཚངས་པ།", phonetics: "tsang pa", translation: "Brahma" },
           ],
@@ -418,12 +735,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "རླུང་ལྷ་སྣ་ཚོགས་དབང་ཕྱུག་མཆོད་མ།",
           phonetics: "loung lha / na tso / ouang tchouk / tcheu ma",
-          translation: "du culte des dieux les plus puissants: Indra, Agni, Brahma,",
+          translation:
+            "du culte des dieux les plus puissants: Indra, Agni, Brahma,",
           words: [
-            { tibetan: "རླུང་ལྷ་", phonetics: "loung lha", translation: "Vayou" },
-            { tibetan: "སྣ་ཚོགས་", phonetics: "na tso", translation: "et autres" },
-            { tibetan: "དབང་ཕྱུག་", phonetics: "ouang tchouk", translation: "les plus puissants" },
-            { tibetan: "མཆོད་མ།", phonetics: "tcheu ma", translation: "celle qui est objet de culte" },
+            {
+              tibetan: "རླུང་ལྷ་",
+              phonetics: "loung lha",
+              translation: "Vayou",
+            },
+            {
+              tibetan: "སྣ་ཚོགས་",
+              phonetics: "na tso",
+              translation: "et autres",
+            },
+            {
+              tibetan: "དབང་ཕྱུག་",
+              phonetics: "ouang tchouk",
+              translation: "les plus puissants",
+            },
+            {
+              tibetan: "མཆོད་མ།",
+              phonetics: "tcheu ma",
+              translation: "celle qui est objet de culte",
+            },
           ],
         },
         {
@@ -431,12 +765,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "འབྱུང་པོ་རོ་ལངས་དྲི་ཟ་རྣམས་དང།",
           phonetics: "djoung po / ro lang / dri za / nam tang",
-          translation: "Vayou et autres, celle devant qui s'inclinent et que louent",
+          translation:
+            "Vayou et autres, celle devant qui s'inclinent et que louent",
           words: [
-            { tibetan: "འབྱུང་པོ་", phonetics: "djoung po", translation: "élémentaux" },
-            { tibetan: "རོ་ལངས་", phonetics: "ro lang", translation: "zombies" },
-            { tibetan: "དྲི་ཟ་", phonetics: "dri za", translation: "gandharva" },
-            { tibetan: "རྣམས་དང།", phonetics: "nam tang", translation: "et autres" },
+            {
+              tibetan: "འབྱུང་པོ་",
+              phonetics: "djoung po",
+              translation: "élémentaux",
+            },
+            {
+              tibetan: "རོ་ལངས་",
+              phonetics: "ro lang",
+              translation: "zombies",
+            },
+            {
+              tibetan: "དྲི་ཟ་",
+              phonetics: "dri za",
+              translation: "gandharva",
+            },
+            {
+              tibetan: "རྣམས་དང།",
+              phonetics: "nam tang",
+              translation: "et autres",
+            },
           ],
         },
         {
@@ -444,12 +795,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "གནོད་སྦྱིན་ཚོགས་ཀྱིས་མདུན་ནས་བསྟོད་མ།",
           phonetics: "neu djin / tso kyi / dun né / teu ma",
-          translation: "les élémentaux, les zombies, les gandharva et les neudjin.",
+          translation:
+            "les élémentaux, les zombies, les gandharva et les neudjin.",
           words: [
-            { tibetan: "གནོད་སྦྱིན་", phonetics: "neu djin", translation: "neudjin" },
-            { tibetan: "ཚོགས་ཀྱིས་", phonetics: "tso kyi", translation: "foule" },
-            { tibetan: "མདུན་ནས་", phonetics: "dun né", translation: "devant elle" },
-            { tibetan: "བསྟོད་མ།", phonetics: "teu ma", translation: "celle qui est louée" },
+            {
+              tibetan: "གནོད་སྦྱིན་",
+              phonetics: "neu djin",
+              translation: "neudjin",
+            },
+            {
+              tibetan: "ཚོགས་ཀྱིས་",
+              phonetics: "tso kyi",
+              translation: "foule",
+            },
+            {
+              tibetan: "མདུན་ནས་",
+              phonetics: "dun né",
+              translation: "devant elle",
+            },
+            {
+              tibetan: "བསྟོད་མ།",
+              phonetics: "teu ma",
+              translation: "celle qui est louée",
+            },
           ],
         },
         // Louange 7
@@ -469,9 +837,21 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / tret tché dja tang / phet kyi",
           translation: "Je rends hommage à celle qui par TRET et PHET",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ཏྲཊ་ཅེས་བྱ་དང་", phonetics: "tret tché dja tang", translation: "TRET" },
-            { tibetan: "ཕཊ་ཀྱིས།", phonetics: "phet kyi", translation: "et PHET" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ཏྲཊ་ཅེས་བྱ་དང་",
+              phonetics: "tret tché dja tang",
+              translation: "TRET",
+            },
+            {
+              tibetan: "ཕཊ་ཀྱིས།",
+              phonetics: "phet kyi",
+              translation: "et PHET",
+            },
           ],
         },
         {
@@ -481,10 +861,26 @@ export const louangeTara: PracticeText = {
           phonetics: "pa reul / trul khor / rap tou / djom ma",
           translation: "anéantit complètement les machinations extérieures,",
           words: [
-            { tibetan: "ཕ་རོལ་", phonetics: "pa reul", translation: "extérieures" },
-            { tibetan: "འཁྲུལ་འཁོར་", phonetics: "trul khor", translation: "machinations" },
-            { tibetan: "རབ་ཏུ་", phonetics: "rap tou", translation: "complètement" },
-            { tibetan: "འཇོམས་མ།", phonetics: "djom ma", translation: "celle qui anéantit" },
+            {
+              tibetan: "ཕ་རོལ་",
+              phonetics: "pa reul",
+              translation: "extérieures",
+            },
+            {
+              tibetan: "འཁྲུལ་འཁོར་",
+              phonetics: "trul khor",
+              translation: "machinations",
+            },
+            {
+              tibetan: "རབ་ཏུ་",
+              phonetics: "rap tou",
+              translation: "complètement",
+            },
+            {
+              tibetan: "འཇོམས་མ།",
+              phonetics: "djom ma",
+              translation: "celle qui anéantit",
+            },
           ],
         },
         {
@@ -492,12 +888,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "གཡས་བསྐུམས་གཡོན་བརྐྱངས་ཞབས་ཀྱིས་མནན་ཏེ།",
           phonetics: "yé koum / yeun kyang / chap kyi / nen té",
-          translation: "qui subjugue par sa jambe droite repliée et sa gauche tendue",
+          translation:
+            "qui subjugue par sa jambe droite repliée et sa gauche tendue",
           words: [
-            { tibetan: "གཡས་བསྐུམས་", phonetics: "yé koum", translation: "droite repliée" },
-            { tibetan: "གཡོན་བརྐྱངས་", phonetics: "yeun kyang", translation: "gauche tendue" },
-            { tibetan: "ཞབས་ཀྱིས་", phonetics: "chap kyi", translation: "par ses jambes" },
-            { tibetan: "མནན་ཏེ།", phonetics: "nen té", translation: "qui subjugue" },
+            {
+              tibetan: "གཡས་བསྐུམས་",
+              phonetics: "yé koum",
+              translation: "droite repliée",
+            },
+            {
+              tibetan: "གཡོན་བརྐྱངས་",
+              phonetics: "yeun kyang",
+              translation: "gauche tendue",
+            },
+            {
+              tibetan: "ཞབས་ཀྱིས་",
+              phonetics: "chap kyi",
+              translation: "par ses jambes",
+            },
+            {
+              tibetan: "མནན་ཏེ།",
+              phonetics: "nen té",
+              translation: "qui subjugue",
+            },
           ],
         },
         {
@@ -507,10 +920,26 @@ export const louangeTara: PracticeText = {
           phonetics: "mé bar / throuk pa / chin tou / bar ma",
           translation: "et qui consume totalement par le feu qui fait rage.",
           words: [
-            { tibetan: "མེ་འབར་", phonetics: "mé bar", translation: "feu qui brûle" },
-            { tibetan: "འཁྲུག་པ་", phonetics: "throuk pa", translation: "qui fait rage" },
-            { tibetan: "ཤིན་ཏུ་", phonetics: "chin tou", translation: "totalement" },
-            { tibetan: "འབར་མ།", phonetics: "bar ma", translation: "celle qui consume" },
+            {
+              tibetan: "མེ་འབར་",
+              phonetics: "mé bar",
+              translation: "feu qui brûle",
+            },
+            {
+              tibetan: "འཁྲུག་པ་",
+              phonetics: "throuk pa",
+              translation: "qui fait rage",
+            },
+            {
+              tibetan: "ཤིན་ཏུ་",
+              phonetics: "chin tou",
+              translation: "totalement",
+            },
+            {
+              tibetan: "འབར་མ།",
+              phonetics: "bar ma",
+              translation: "celle qui consume",
+            },
           ],
         },
         // Louange 8
@@ -519,7 +948,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "8. Dreulma Dudjom Ouangtchoukma - སྒྲོལ་མ་བདུད་འཇོམས་དབང་ཕྱུག་མ་",
+          translation:
+            "8. Dreulma Dudjom Ouangtchoukma - སྒྲོལ་མ་བདུད་འཇོམས་དབང་ཕྱུག་མ་",
           words: [],
           src: "/21Tara/Tara8.jpg",
         },
@@ -530,10 +960,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / tou ré / djik pa / tchen mo",
           translation: "Je rends hommage à TOURÉ qui triomphe parfaitement",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
             { tibetan: "ཏུ་རེ་", phonetics: "tou ré", translation: "TOURÉ" },
-            { tibetan: "འཇིགས་པ་", phonetics: "djik pa", translation: "les plus virulents" },
-            { tibetan: "ཆེན་མོ།", phonetics: "tchen mo", translation: "grands" },
+            {
+              tibetan: "འཇིགས་པ་",
+              phonetics: "djik pa",
+              translation: "les plus virulents",
+            },
+            {
+              tibetan: "ཆེན་མོ།",
+              phonetics: "tchen mo",
+              translation: "grands",
+            },
           ],
         },
         {
@@ -543,10 +985,26 @@ export const louangeTara: PracticeText = {
           phonetics: "du kyi / pa ouo / nam par / djom ma",
           translation: "des démons les plus virulents,",
           words: [
-            { tibetan: "བདུད་ཀྱི་", phonetics: "du kyi", translation: "des démons" },
-            { tibetan: "དཔའ་བོ་", phonetics: "pa ouo", translation: "les héros" },
-            { tibetan: "རྣམ་པར་", phonetics: "nam par", translation: "parfaitement" },
-            { tibetan: "འཇོམས་མ།", phonetics: "djom ma", translation: "celle qui triomphe" },
+            {
+              tibetan: "བདུད་ཀྱི་",
+              phonetics: "du kyi",
+              translation: "des démons",
+            },
+            {
+              tibetan: "དཔའ་བོ་",
+              phonetics: "pa ouo",
+              translation: "les héros",
+            },
+            {
+              tibetan: "རྣམ་པར་",
+              phonetics: "nam par",
+              translation: "parfaitement",
+            },
+            {
+              tibetan: "འཇོམས་མ།",
+              phonetics: "djom ma",
+              translation: "celle qui triomphe",
+            },
           ],
         },
         {
@@ -556,9 +1014,21 @@ export const louangeTara: PracticeText = {
           phonetics: "tchou kyé chal ni / thro nyer / den dzé",
           translation: "à celle dont le visage de lotus froncé de courroux",
           words: [
-            { tibetan: "ཆུ་སྐྱེས་ཞལ་ནི་", phonetics: "tchou kyé chal ni", translation: "visage de lotus" },
-            { tibetan: "ཁྲོ་གཉེར་", phonetics: "thro nyer", translation: "froncé de courroux" },
-            { tibetan: "ལྡན་མཛད།", phonetics: "den dzé", translation: "qui arbore" },
+            {
+              tibetan: "ཆུ་སྐྱེས་ཞལ་ནི་",
+              phonetics: "tchou kyé chal ni",
+              translation: "visage de lotus",
+            },
+            {
+              tibetan: "ཁྲོ་གཉེར་",
+              phonetics: "thro nyer",
+              translation: "froncé de courroux",
+            },
+            {
+              tibetan: "ལྡན་མཛད།",
+              phonetics: "den dzé",
+              translation: "qui arbore",
+            },
           ],
         },
         {
@@ -568,10 +1038,22 @@ export const louangeTara: PracticeText = {
           phonetics: "dra ouo / tham tché / ma lu / seu ma",
           translation: "tue tous les ennemis jusqu'au dernier.",
           words: [
-            { tibetan: "དགྲ་བོ་", phonetics: "dra ouo", translation: "ennemis" },
+            {
+              tibetan: "དགྲ་བོ་",
+              phonetics: "dra ouo",
+              translation: "ennemis",
+            },
             { tibetan: "ཐམས་ཅད་", phonetics: "tham tché", translation: "tous" },
-            { tibetan: "མ་ལུས་", phonetics: "ma lu", translation: "jusqu'au dernier" },
-            { tibetan: "གསོད་མ།", phonetics: "seu ma", translation: "celle qui tue" },
+            {
+              tibetan: "མ་ལུས་",
+              phonetics: "ma lu",
+              translation: "jusqu'au dernier",
+            },
+            {
+              tibetan: "གསོད་མ།",
+              phonetics: "seu ma",
+              translation: "celle qui tue",
+            },
           ],
         },
         // Louange 9
@@ -589,12 +1071,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་དཀོན་མཆོག་གསུམ་མཚོན་ཕྱག་རྒྱའི།",
           phonetics: "tcha tsel / keun tchok soum tseun / tcha gyeï",
-          translation: "Je rends hommage à celle dont le cœur est parfaitement orné",
+          translation:
+            "Je rends hommage à celle dont le cœur est parfaitement orné",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "དཀོན་མཆོག་གསུམ་", phonetics: "keun tchok soum", translation: "les Trois Rares et Sublimes" },
-            { tibetan: "མཚོན་", phonetics: "tseun", translation: "qui symbolise" },
-            { tibetan: "ཕྱག་རྒྱའི།", phonetics: "tcha gyeï", translation: "du moudra" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "དཀོན་མཆོག་གསུམ་",
+              phonetics: "keun tchok soum",
+              translation: "les Trois Rares et Sublimes",
+            },
+            {
+              tibetan: "མཚོན་",
+              phonetics: "tseun",
+              translation: "qui symbolise",
+            },
+            {
+              tibetan: "ཕྱག་རྒྱའི།",
+              phonetics: "tcha gyeï",
+              translation: "du moudra",
+            },
           ],
         },
         {
@@ -602,11 +1101,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "སོར་མོས་ཐུགས་ཀར་རྣམ་པར་བརྒྱན་མ།",
           phonetics: "sor meu / thouk kar / nam par / gyen ma",
-          translation: "du moudra des Trois Rares et Sublimes que forment ses doigts,",
+          translation:
+            "du moudra des Trois Rares et Sublimes que forment ses doigts,",
           words: [
-            { tibetan: "སོར་མོས་", phonetics: "sor meu", translation: "ses doigts" },
-            { tibetan: "ཐུགས་ཀར་", phonetics: "thouk kar", translation: "au cœur" },
-            { tibetan: "རྣམ་པར་", phonetics: "nam par", translation: "parfaitement" },
+            {
+              tibetan: "སོར་མོས་",
+              phonetics: "sor meu",
+              translation: "ses doigts",
+            },
+            {
+              tibetan: "ཐུགས་ཀར་",
+              phonetics: "thouk kar",
+              translation: "au cœur",
+            },
+            {
+              tibetan: "རྣམ་པར་",
+              phonetics: "nam par",
+              translation: "parfaitement",
+            },
             { tibetan: "བརྒྱན་", phonetics: "gyen", translation: "ornée" },
             { tibetan: "མ།", phonetics: "ma", translation: "celle" },
           ],
@@ -618,10 +1130,26 @@ export const louangeTara: PracticeText = {
           phonetics: "ma lu / tcho kyi / khor leu / gyen peï",
           translation: "qui est parée de la roue universelle",
           words: [
-            { tibetan: "མ་ལུས་", phonetics: "ma lu", translation: "universelle" },
-            { tibetan: "ཕྱོགས་ཀྱི་", phonetics: "tcho kyi", translation: "des directions" },
-            { tibetan: "འཁོར་ལོས་", phonetics: "khor leu", translation: "roue" },
-            { tibetan: "བརྒྱན་པའི།", phonetics: "gyen peï", translation: "parée de" },
+            {
+              tibetan: "མ་ལུས་",
+              phonetics: "ma lu",
+              translation: "universelle",
+            },
+            {
+              tibetan: "ཕྱོགས་ཀྱི་",
+              phonetics: "tcho kyi",
+              translation: "des directions",
+            },
+            {
+              tibetan: "འཁོར་ལོས་",
+              phonetics: "khor leu",
+              translation: "roue",
+            },
+            {
+              tibetan: "བརྒྱན་པའི།",
+              phonetics: "gyen peï",
+              translation: "parée de",
+            },
           ],
         },
         {
@@ -631,10 +1159,26 @@ export const louangeTara: PracticeText = {
           phonetics: "rang gui / eu kyi / tsok nam / trouk ma",
           translation: "dont les faisceaux lumineux désintégrent.",
           words: [
-            { tibetan: "རང་གི་", phonetics: "rang gui", translation: "ses propres" },
-            { tibetan: "འོད་ཀྱི་", phonetics: "eu kyi", translation: "lumineux" },
-            { tibetan: "ཚོགས་རྣམས་", phonetics: "tsok nam", translation: "faisceaux" },
-            { tibetan: "འཁྲུག་མ།", phonetics: "trouk ma", translation: "celle qui désintègre" },
+            {
+              tibetan: "རང་གི་",
+              phonetics: "rang gui",
+              translation: "ses propres",
+            },
+            {
+              tibetan: "འོད་ཀྱི་",
+              phonetics: "eu kyi",
+              translation: "lumineux",
+            },
+            {
+              tibetan: "ཚོགས་རྣམས་",
+              phonetics: "tsok nam",
+              translation: "faisceaux",
+            },
+            {
+              tibetan: "འཁྲུག་མ།",
+              phonetics: "trouk ma",
+              translation: "celle qui désintègre",
+            },
           ],
         },
         // Louange 10
@@ -643,7 +1187,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "10. Dreulma Nyangen Seldjéma - སྒྲོལ་མ་མྱ་ངན་སེལ་བྱེད་མ་",
+          translation:
+            "10. Dreulma Nyangen Seldjéma - སྒྲོལ་མ་མྱ་ངན་སེལ་བྱེད་མ་",
           words: [],
           src: "/21Tara/Tara10.jpg",
         },
@@ -654,9 +1199,21 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / rap tou ga oua / dji peï",
           translation: "Je rends hommage à celle qui, depuis son diadème,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "རབ་ཏུ་དགའ་བ་", phonetics: "rap tou ga oua", translation: "joie parfaite" },
-            { tibetan: "བརྗིད་པའི།", phonetics: "dji peï", translation: "éblouissante" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "རབ་ཏུ་དགའ་བ་",
+              phonetics: "rap tou ga oua",
+              translation: "joie parfaite",
+            },
+            {
+              tibetan: "བརྗིད་པའི།",
+              phonetics: "dji peï",
+              translation: "éblouissante",
+            },
           ],
         },
         {
@@ -664,12 +1221,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "དབུ་རྒྱན་འོད་ཀྱི་འཕྲེང་བ་སྤེལ་མ།",
           phonetics: "ou gyen / eu kyi / treng oua / pel ma",
-          translation: "répand des guirlandes de lumière qui apportent la joie parfaite et éblouissent,",
+          translation:
+            "répand des guirlandes de lumière qui apportent la joie parfaite et éblouissent,",
           words: [
-            { tibetan: "དབུ་རྒྱན་", phonetics: "ou gyen", translation: "diadème" },
-            { tibetan: "འོད་ཀྱི་", phonetics: "eu kyi", translation: "de lumière" },
-            { tibetan: "འཕྲེང་བ་", phonetics: "treng oua", translation: "guirlandes" },
-            { tibetan: "སྤེལ་མ།", phonetics: "pel ma", translation: "celle qui répand" },
+            {
+              tibetan: "དབུ་རྒྱན་",
+              phonetics: "ou gyen",
+              translation: "diadème",
+            },
+            {
+              tibetan: "འོད་ཀྱི་",
+              phonetics: "eu kyi",
+              translation: "de lumière",
+            },
+            {
+              tibetan: "འཕྲེང་བ་",
+              phonetics: "treng oua",
+              translation: "guirlandes",
+            },
+            {
+              tibetan: "སྤེལ་མ།",
+              phonetics: "pel ma",
+              translation: "celle qui répand",
+            },
           ],
         },
         {
@@ -679,8 +1253,16 @@ export const louangeTara: PracticeText = {
           phonetics: "ché pa rap ché / tutta ra yi",
           translation: "celle qui par l'éclat de rire de TUTTARA",
           words: [
-            { tibetan: "བཞད་པ་རབ་བཞད་", phonetics: "ché pa rap ché", translation: "éclat de rire" },
-            { tibetan: "ཏུཏྟཱ་ར་ཡིས།", phonetics: "tutta ra yi", translation: "par TUTTARA" },
+            {
+              tibetan: "བཞད་པ་རབ་བཞད་",
+              phonetics: "ché pa rap ché",
+              translation: "éclat de rire",
+            },
+            {
+              tibetan: "ཏུཏྟཱ་ར་ཡིས།",
+              phonetics: "tutta ra yi",
+              translation: "par TUTTARA",
+            },
           ],
         },
         {
@@ -690,10 +1272,26 @@ export const louangeTara: PracticeText = {
           phonetics: "du tang / djik ten / ouang tou / dzé ma",
           translation: "assujettit Mara et le monde.",
           words: [
-            { tibetan: "བདུད་དང་", phonetics: "du tang", translation: "Mara et" },
-            { tibetan: "འཇིག་རྟེན་", phonetics: "djik ten", translation: "le monde" },
-            { tibetan: "དབང་ཏུ་", phonetics: "ouang tou", translation: "sous son pouvoir" },
-            { tibetan: "མཛད་མ།", phonetics: "dzé ma", translation: "celle qui assujettit" },
+            {
+              tibetan: "བདུད་དང་",
+              phonetics: "du tang",
+              translation: "Mara et",
+            },
+            {
+              tibetan: "འཇིག་རྟེན་",
+              phonetics: "djik ten",
+              translation: "le monde",
+            },
+            {
+              tibetan: "དབང་ཏུ་",
+              phonetics: "ouang tou",
+              translation: "sous son pouvoir",
+            },
+            {
+              tibetan: "མཛད་མ།",
+              phonetics: "dzé ma",
+              translation: "celle qui assujettit",
+            },
           ],
         },
         // Louange 11
@@ -702,7 +1300,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "11. Dreulma Djikten Ouangduma - སྒྲོལ་མ་འཇིག་རྟེན་དབང་སྡུད་མ་",
+          translation:
+            "11. Dreulma Djikten Ouangduma - སྒྲོལ་མ་འཇིག་རྟེན་དབང་སྡུད་མ་",
           words: [],
           src: "/21Tara/Tara11.jpg",
         },
@@ -711,11 +1310,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ས་གཞི་སྐྱོང་བའི་ཚོགས་རྣམས།",
           phonetics: "tcha tsel / sa chi kyong oueï / tsok nam",
-          translation: "Je rends hommage à celle qui a le pouvoir d'attirer à elle",
+          translation:
+            "Je rends hommage à celle qui a le pouvoir d'attirer à elle",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ས་གཞི་སྐྱོང་བའི་", phonetics: "sa chi kyong oueï", translation: "protecteurs de l'univers" },
-            { tibetan: "ཚོགས་རྣམས།", phonetics: "tsok nam", translation: "l'assemblée" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ས་གཞི་སྐྱོང་བའི་",
+              phonetics: "sa chi kyong oueï",
+              translation: "protecteurs de l'univers",
+            },
+            {
+              tibetan: "ཚོགས་རྣམས།",
+              phonetics: "tsok nam",
+              translation: "l'assemblée",
+            },
           ],
         },
         {
@@ -723,11 +1335,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཐམས་ཅད་འགུགས་པར་ནུས་པ་ཉིད་མ།",
           phonetics: "tham tché / gouk par / nu pa nyi ma",
-          translation: "l'assemblée des protecteurs de l'univers et toute leur suite,",
+          translation:
+            "l'assemblée des protecteurs de l'univers et toute leur suite,",
           words: [
-            { tibetan: "ཐམས་ཅད་", phonetics: "tham tché", translation: "toute leur suite" },
-            { tibetan: "འགུགས་པར་", phonetics: "gouk par", translation: "d'attirer" },
-            { tibetan: "ནུས་པ་ཉིད་མ།", phonetics: "nu pa nyi ma", translation: "celle qui a le pouvoir" },
+            {
+              tibetan: "ཐམས་ཅད་",
+              phonetics: "tham tché",
+              translation: "toute leur suite",
+            },
+            {
+              tibetan: "འགུགས་པར་",
+              phonetics: "gouk par",
+              translation: "d'attirer",
+            },
+            {
+              tibetan: "ནུས་པ་ཉིད་མ།",
+              phonetics: "nu pa nyi ma",
+              translation: "celle qui a le pouvoir",
+            },
           ],
         },
         {
@@ -735,11 +1360,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཁྲོ་གཉེར་གཡོ་བའི་ཡི་གེ་ཧཱུྃ་གིས།",
           phonetics: "thro nyer / yo oueï / yi gué houng gui",
-          translation: "celle qui en fronçant son visage et par la syllabe HOUNG",
+          translation:
+            "celle qui en fronçant son visage et par la syllabe HOUNG",
           words: [
-            { tibetan: "ཁྲོ་གཉེར་", phonetics: "thro nyer", translation: "rides de colère" },
-            { tibetan: "གཡོ་བའི་", phonetics: "yo oueï", translation: "fronçant" },
-            { tibetan: "ཡི་གེ་ཧཱུྃ་གིས།", phonetics: "yi gué houng gui", translation: "par la syllabe HOUNG" },
+            {
+              tibetan: "ཁྲོ་གཉེར་",
+              phonetics: "thro nyer",
+              translation: "rides de colère",
+            },
+            {
+              tibetan: "གཡོ་བའི་",
+              phonetics: "yo oueï",
+              translation: "fronçant",
+            },
+            {
+              tibetan: "ཡི་གེ་ཧཱུྃ་གིས།",
+              phonetics: "yi gué houng gui",
+              translation: "par la syllabe HOUNG",
+            },
           ],
         },
         {
@@ -749,9 +1387,21 @@ export const louangeTara: PracticeText = {
           phonetics: "pong pa / tham tché / nam par dreul ma",
           translation: "délivre de toutes les formes de pauvreté.",
           words: [
-            { tibetan: "ཕོངས་པ་", phonetics: "pong pa", translation: "pauvreté" },
-            { tibetan: "ཐམས་ཅད་", phonetics: "tham tché", translation: "toutes les formes" },
-            { tibetan: "རྣམ་པར་སྒྲོལ་མ།", phonetics: "nam par dreul ma", translation: "celle qui délivre" },
+            {
+              tibetan: "ཕོངས་པ་",
+              phonetics: "pong pa",
+              translation: "pauvreté",
+            },
+            {
+              tibetan: "ཐམས་ཅད་",
+              phonetics: "tham tché",
+              translation: "toutes les formes",
+            },
+            {
+              tibetan: "རྣམ་པར་སྒྲོལ་མ།",
+              phonetics: "nam par dreul ma",
+              translation: "celle qui délivre",
+            },
           ],
         },
         // Louange 12
@@ -771,10 +1421,26 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / da oueï / toum pu / ou gyen",
           translation: "Je rends hommage à celle qui scintille par son diadème",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ཟླ་བའི་", phonetics: "da oueï", translation: "de lune" },
-            { tibetan: "དུམ་བུས་", phonetics: "toum pu", translation: "croissant" },
-            { tibetan: "དབུ་བརྒྱན།", phonetics: "ou gyen", translation: "diadème" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ཟླ་བའི་",
+              phonetics: "da oueï",
+              translation: "de lune",
+            },
+            {
+              tibetan: "དུམ་བུས་",
+              phonetics: "toum pu",
+              translation: "croissant",
+            },
+            {
+              tibetan: "དབུ་བརྒྱན།",
+              phonetics: "ou gyen",
+              translation: "diadème",
+            },
           ],
         },
         {
@@ -784,9 +1450,17 @@ export const louangeTara: PracticeText = {
           phonetics: "gyen pa / tham tché / chin tou bar ma",
           translation: "avec le croissant de lune et par tous ses ornements,",
           words: [
-            { tibetan: "བརྒྱན་པ་", phonetics: "gyen pa", translation: "ornements" },
+            {
+              tibetan: "བརྒྱན་པ་",
+              phonetics: "gyen pa",
+              translation: "ornements",
+            },
             { tibetan: "ཐམས་ཅད་", phonetics: "tham tché", translation: "tous" },
-            { tibetan: "ཤིན་ཏུ་འབར་མ།", phonetics: "chin tou bar ma", translation: "celle qui scintille" },
+            {
+              tibetan: "ཤིན་ཏུ་འབར་མ།",
+              phonetics: "chin tou bar ma",
+              translation: "celle qui scintille",
+            },
           ],
         },
         {
@@ -796,9 +1470,21 @@ export const louangeTara: PracticeText = {
           phonetics: "rel peï / treu na / eu pa / mé lé",
           translation: "à celle qui émet continuellement une lumière intense",
           words: [
-            { tibetan: "རལ་པའི་", phonetics: "rel peï", translation: "de sa chevelure" },
-            { tibetan: "ཁྲོད་ན་", phonetics: "treu na", translation: "au sein" },
-            { tibetan: "འོད་དཔག་མེད་", phonetics: "eu pa mé", translation: "Amitabha" },
+            {
+              tibetan: "རལ་པའི་",
+              phonetics: "rel peï",
+              translation: "de sa chevelure",
+            },
+            {
+              tibetan: "ཁྲོད་ན་",
+              phonetics: "treu na",
+              translation: "au sein",
+            },
+            {
+              tibetan: "འོད་དཔག་མེད་",
+              phonetics: "eu pa mé",
+              translation: "Amitabha",
+            },
             { tibetan: "ལས།", phonetics: "lé", translation: "provenant de" },
           ],
         },
@@ -809,10 +1495,26 @@ export const louangeTara: PracticeText = {
           phonetics: "tak par / shin tou / eu rap / dzé ma",
           translation: "provenant d'Amitabha dans sa chevelure.",
           words: [
-            { tibetan: "རྟག་པར་", phonetics: "tak par", translation: "continuellement" },
-            { tibetan: "ཤིན་ཏུ་", phonetics: "shin tou", translation: "intensément" },
-            { tibetan: "འོད་རབ་", phonetics: "eu rap", translation: "lumière intense" },
-            { tibetan: "མཛད་མ།", phonetics: "dzé ma", translation: "celle qui émet" },
+            {
+              tibetan: "རྟག་པར་",
+              phonetics: "tak par",
+              translation: "continuellement",
+            },
+            {
+              tibetan: "ཤིན་ཏུ་",
+              phonetics: "shin tou",
+              translation: "intensément",
+            },
+            {
+              tibetan: "འོད་རབ་",
+              phonetics: "eu rap",
+              translation: "lumière intense",
+            },
+            {
+              tibetan: "མཛད་མ།",
+              phonetics: "dzé ma",
+              translation: "celle qui émet",
+            },
           ],
         },
         // Louange 13
@@ -821,7 +1523,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "13. Dreulma Yongsou Djéma - སྒྲོལ་མ་ཡོངས་སུ་སྨིན་བྱེད་མ་",
+          translation:
+            "13. Dreulma Yongsou Djéma - སྒྲོལ་མ་ཡོངས་སུ་སྨིན་བྱེད་མ་",
           words: [],
           src: "/21Tara/Tara13.jpg",
         },
@@ -832,8 +1535,16 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / kal pa tha meï / mé / tar",
           translation: "Je rends hommage à celle qui demeure au cœur",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "བསྐལ་པ་ཐ་མའི་", phonetics: "kal pa tha meï", translation: "fin des temps" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "བསྐལ་པ་ཐ་མའི་",
+              phonetics: "kal pa tha meï",
+              translation: "fin des temps",
+            },
             { tibetan: "མེ་", phonetics: "mé", translation: "feu" },
             { tibetan: "ལྟར།", phonetics: "tar", translation: "semblable" },
           ],
@@ -843,12 +1554,25 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "འབར་བའི་ཕྲེང་བའི་དབུས་ན་གནས་མ།",
           phonetics: "bar oueï / treng oueï / u na / né ma",
-          translation: "d'une guirlande flamboyante semblable à un feu de fin des temps,",
+          translation:
+            "d'une guirlande flamboyante semblable à un feu de fin des temps,",
           words: [
-            { tibetan: "འབར་བའི་", phonetics: "bar oueï", translation: "flamboyante" },
-            { tibetan: "ཕྲེང་བའི་", phonetics: "treng oueï", translation: "guirlande" },
+            {
+              tibetan: "འབར་བའི་",
+              phonetics: "bar oueï",
+              translation: "flamboyante",
+            },
+            {
+              tibetan: "ཕྲེང་བའི་",
+              phonetics: "treng oueï",
+              translation: "guirlande",
+            },
             { tibetan: "དབུས་ན་", phonetics: "u na", translation: "au cœur" },
-            { tibetan: "གནས་མ།", phonetics: "né ma", translation: "celle qui demeure" },
+            {
+              tibetan: "གནས་མ།",
+              phonetics: "né ma",
+              translation: "celle qui demeure",
+            },
           ],
         },
         {
@@ -856,12 +1580,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "གཡས་བརྐྱངས་གཡོན་བསྐུམས་ཀུན་ནས་བསྐོར་དགའི།",
           phonetics: "yé kyang / yeun koum / kun né / kor gueï",
-          translation: "à celle qui, avec la jambe droite tendue et la gauche repliée,",
+          translation:
+            "à celle qui, avec la jambe droite tendue et la gauche repliée,",
           words: [
-            { tibetan: "གཡས་བརྐྱངས་", phonetics: "yé kyang", translation: "droite tendue" },
-            { tibetan: "གཡོན་བསྐུམས་", phonetics: "yeun koum", translation: "gauche repliée" },
-            { tibetan: "ཀུན་ནས་", phonetics: "kun né", translation: "sous toutes ses formes" },
-            { tibetan: "བསྐོར་དགའི།", phonetics: "kor gueï", translation: "se réjouissent de la roue [du Dharma]" },
+            {
+              tibetan: "གཡས་བརྐྱངས་",
+              phonetics: "yé kyang",
+              translation: "droite tendue",
+            },
+            {
+              tibetan: "གཡོན་བསྐུམས་",
+              phonetics: "yeun koum",
+              translation: "gauche repliée",
+            },
+            {
+              tibetan: "ཀུན་ནས་",
+              phonetics: "kun né",
+              translation: "sous toutes ses formes",
+            },
+            {
+              tibetan: "བསྐོར་དགའི།",
+              phonetics: "kor gueï",
+              translation: "se réjouissent de la roue [du Dharma]",
+            },
           ],
         },
         {
@@ -869,12 +1610,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "དགྲ་ཡི་དཔུང་ནི་རྣམ་པར་འཇོམས་མ།",
           phonetics: "dra yi / poung ni / nam par / djom ma",
-          translation: "vainc complètement les hordes des ennemis de ceux qui se réjouissent de l'exposition de l'enseignement sous toutes ses formes.",
+          translation:
+            "vainc complètement les hordes des ennemis de ceux qui se réjouissent de l'exposition de l'enseignement sous toutes ses formes.",
           words: [
-            { tibetan: "དགྲ་ཡི་", phonetics: "dra yi", translation: "des ennemis" },
-            { tibetan: "དཔུང་ནི་", phonetics: "poung ni", translation: "les hordes" },
-            { tibetan: "རྣམ་པར་", phonetics: "nam par", translation: "complètement" },
-            { tibetan: "འཇོམས་མ།", phonetics: "djom ma", translation: "celle qui vainc" },
+            {
+              tibetan: "དགྲ་ཡི་",
+              phonetics: "dra yi",
+              translation: "des ennemis",
+            },
+            {
+              tibetan: "དཔུང་ནི་",
+              phonetics: "poung ni",
+              translation: "les hordes",
+            },
+            {
+              tibetan: "རྣམ་པར་",
+              phonetics: "nam par",
+              translation: "complètement",
+            },
+            {
+              tibetan: "འཇོམས་མ།",
+              phonetics: "djom ma",
+              translation: "celle qui vainc",
+            },
           ],
         },
         // Louange 14
@@ -892,11 +1650,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ས་གཞིའི་ངོས་ལ་ཕྱག་གི",
           phonetics: "tcha tsel / sa chi / gneu la / tcha gui",
-          translation: "Je rends hommage à celle qui écrase de la paume de sa main,",
+          translation:
+            "Je rends hommage à celle qui écrase de la paume de sa main,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ས་གཞིའི་", phonetics: "sa chi", translation: "l'univers" },
-            { tibetan: "ངོས་ལ་ཕྱག་གི", phonetics: "gneu la tcha gui", translation: "de sa main" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ས་གཞིའི་",
+              phonetics: "sa chi",
+              translation: "l'univers",
+            },
+            {
+              tibetan: "ངོས་ལ་ཕྱག་གི",
+              phonetics: "gneu la tcha gui",
+              translation: "de sa main",
+            },
           ],
         },
         {
@@ -906,10 +1677,26 @@ export const louangeTara: PracticeText = {
           phonetics: "thil gyi / nun tching / chap kyi / doung ma",
           translation: "frappe de ses pieds la surface de l'univers,",
           words: [
-            { tibetan: "མཐིལ་གྱིས་", phonetics: "thil gyi", translation: "paume" },
-            { tibetan: "བསྣུན་ཅིང་", phonetics: "nun tching", translation: "écrase" },
-            { tibetan: "ཞབས་ཀྱིས་", phonetics: "chap kyi", translation: "de ses pieds" },
-            { tibetan: "བརྡུང་མ།", phonetics: "doung ma", translation: "celle qui frappe" },
+            {
+              tibetan: "མཐིལ་གྱིས་",
+              phonetics: "thil gyi",
+              translation: "paume",
+            },
+            {
+              tibetan: "བསྣུན་ཅིང་",
+              phonetics: "nun tching",
+              translation: "écrase",
+            },
+            {
+              tibetan: "ཞབས་ཀྱིས་",
+              phonetics: "chap kyi",
+              translation: "de ses pieds",
+            },
+            {
+              tibetan: "བརྡུང་མ།",
+              phonetics: "doung ma",
+              translation: "celle qui frappe",
+            },
           ],
         },
         {
@@ -919,9 +1706,17 @@ export const louangeTara: PracticeText = {
           phonetics: "tro nyer tchen dzé / yi gué / houng gui",
           translation: "à celle qui, prenant un aspect courroucé,",
           words: [
-            { tibetan: "ཁྲོ་གཉེར་ཅན་མཛད་", phonetics: "tro nyer tchen dzé", translation: "prenant un aspect courroucé" },
+            {
+              tibetan: "ཁྲོ་གཉེར་ཅན་མཛད་",
+              phonetics: "tro nyer tchen dzé",
+              translation: "prenant un aspect courroucé",
+            },
             { tibetan: "ཡི་གེ་", phonetics: "yi gué", translation: "syllabe" },
-            { tibetan: "ཧཱུྃ་གིས།", phonetics: "houng gui", translation: "HOUNG" },
+            {
+              tibetan: "ཧཱུྃ་གིས།",
+              phonetics: "houng gui",
+              translation: "HOUNG",
+            },
           ],
         },
         {
@@ -934,7 +1729,11 @@ export const louangeTara: PracticeText = {
             { tibetan: "རིམ་པ་", phonetics: "rim pa", translation: "degrés" },
             { tibetan: "བདུན་པོ་", phonetics: "dun po", translation: "sept" },
             { tibetan: "རྣམས་ནི་", phonetics: "nam ni", translation: "les" },
-            { tibetan: "འགེམས་མ།", phonetics: "guem ma", translation: "celle qui assujettit" },
+            {
+              tibetan: "འགེམས་མ།",
+              phonetics: "guem ma",
+              translation: "celle qui assujettit",
+            },
           ],
         },
         // Louange 15
@@ -952,11 +1751,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་བདེ་མ་དགེ་མ་ཞི་མ།",
           phonetics: "tcha tsel / dé ma / gué ma / chi ma",
-          translation: "Je rends hommage à celle qui est bienheureuse, vertueuse, paisible,",
+          translation:
+            "Je rends hommage à celle qui est bienheureuse, vertueuse, paisible,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "བདེ་མ་", phonetics: "dé ma", translation: "bienheureuse" },
-            { tibetan: "དགེ་མ་", phonetics: "gué ma", translation: "vertueuse" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "བདེ་མ་",
+              phonetics: "dé ma",
+              translation: "bienheureuse",
+            },
+            {
+              tibetan: "དགེ་མ་",
+              phonetics: "gué ma",
+              translation: "vertueuse",
+            },
             { tibetan: "ཞི་མ།", phonetics: "chi ma", translation: "paisible" },
           ],
         },
@@ -965,12 +1777,25 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "མྱ་ངན་འདས་ཞི་སྤྱོད་ཡུལ་ཉིད་མ།",
           phonetics: "nya gnen / dé chi / tcheu yul / nyi ma",
-          translation: "dont l'essence est le domaine d'activité de la paix qui transcende la souffrance,",
+          translation:
+            "dont l'essence est le domaine d'activité de la paix qui transcende la souffrance,",
           words: [
-            { tibetan: "མྱ་ངན་འདས་", phonetics: "nya gnen dé", translation: "qui transcende la souffrance" },
+            {
+              tibetan: "མྱ་ངན་འདས་",
+              phonetics: "nya gnen dé",
+              translation: "qui transcende la souffrance",
+            },
             { tibetan: "ཞི་", phonetics: "chi", translation: "paix" },
-            { tibetan: "སྤྱོད་ཡུལ་", phonetics: "tcheu yul", translation: "domaine d'activité" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle qui" },
+            {
+              tibetan: "སྤྱོད་ཡུལ་",
+              phonetics: "tcheu yul",
+              translation: "domaine d'activité",
+            },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "celle qui",
+            },
           ],
         },
         {
@@ -981,9 +1806,21 @@ export const louangeTara: PracticeText = {
           translation: "qui au moyen du mantra parfaitement pur avec SOHA",
           words: [
             { tibetan: "སྭཱ་ཧཱ་", phonetics: "so ha", translation: "SOHA" },
-            { tibetan: "ཨོཾ་དང་", phonetics: "om tang", translation: "avec OM" },
-            { tibetan: "ཡང་དག་", phonetics: "yang tak", translation: "parfaitement pur" },
-            { tibetan: "ལྡན་པས།", phonetics: "den pé", translation: "possédant" },
+            {
+              tibetan: "ཨོཾ་དང་",
+              phonetics: "om tang",
+              translation: "avec OM",
+            },
+            {
+              tibetan: "ཡང་དག་",
+              phonetics: "yang tak",
+              translation: "parfaitement pur",
+            },
+            {
+              tibetan: "ལྡན་པས།",
+              phonetics: "den pé",
+              translation: "possédant",
+            },
           ],
         },
         {
@@ -993,10 +1830,26 @@ export const louangeTara: PracticeText = {
           phonetics: "dik pa / tchen po / djom pa / nyi ma",
           translation: "et OM triomphe des actes nuisibles.",
           words: [
-            { tibetan: "སྡིག་པ་", phonetics: "dik pa", translation: "actes nuisibles" },
-            { tibetan: "ཆེན་པོ་", phonetics: "tchen po", translation: "grands" },
-            { tibetan: "འཇོམས་པ་", phonetics: "djom pa", translation: "triomphe" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle qui" },
+            {
+              tibetan: "སྡིག་པ་",
+              phonetics: "dik pa",
+              translation: "actes nuisibles",
+            },
+            {
+              tibetan: "ཆེན་པོ་",
+              phonetics: "tchen po",
+              translation: "grands",
+            },
+            {
+              tibetan: "འཇོམས་པ་",
+              phonetics: "djom pa",
+              translation: "triomphe",
+            },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "celle qui",
+            },
           ],
         },
         // Louange 16
@@ -1014,12 +1867,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ཀུན་ནས་བསྐོར་རབ་དགའ་བའི།",
           phonetics: "tcha tsel / kun né / kor rap / gua oueï",
-          translation: "Je rends hommage à celle qui subjugue complètement tous les ennemis",
+          translation:
+            "Je rends hommage à celle qui subjugue complètement tous les ennemis",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ཀུན་ནས་", phonetics: "kun né", translation: "de tous les enseignements" },
-            { tibetan: "བསྐོར་རབ་", phonetics: "kor rap", translation: "complètement" },
-            { tibetan: "དགའ་བའི།", phonetics: "gua oueï", translation: "ceux qui se réjouissent" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ཀུན་ནས་",
+              phonetics: "kun né",
+              translation: "de tous les enseignements",
+            },
+            {
+              tibetan: "བསྐོར་རབ་",
+              phonetics: "kor rap",
+              translation: "complètement",
+            },
+            {
+              tibetan: "དགའ་བའི།",
+              phonetics: "gua oueï",
+              translation: "ceux qui se réjouissent",
+            },
           ],
         },
         {
@@ -1027,12 +1897,25 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "དགྲ་ཡི་ལུས་ནི་རབ་ཏུ་འགེམས་མ།",
           phonetics: "dra yi / lu ni / rap tou / guem ma",
-          translation: "de ceux qui se réjouissent pleinement de tous les enseignements,",
+          translation:
+            "de ceux qui se réjouissent pleinement de tous les enseignements,",
           words: [
-            { tibetan: "དགྲ་ཡི་", phonetics: "dra yi", translation: "des ennemis" },
+            {
+              tibetan: "དགྲ་ཡི་",
+              phonetics: "dra yi",
+              translation: "des ennemis",
+            },
             { tibetan: "ལུས་ནི་", phonetics: "lu ni", translation: "le corps" },
-            { tibetan: "རབ་ཏུ་", phonetics: "rap tou", translation: "pleinement" },
-            { tibetan: "འགེམས་མ།", phonetics: "guem ma", translation: "celle qui subjugue" },
+            {
+              tibetan: "རབ་ཏུ་",
+              phonetics: "rap tou",
+              translation: "pleinement",
+            },
+            {
+              tibetan: "འགེམས་མ།",
+              phonetics: "guem ma",
+              translation: "celle qui subjugue",
+            },
           ],
         },
         {
@@ -1040,11 +1923,20 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཡི་གེ་བཅུ་པའི་ངག་ནི་བཀོད་པའི།",
           phonetics: "yi gué tchou peï / gnak ni / keu peï",
-          translation: "à celle qui libère par l'établissement du mantra de dix syllabes",
+          translation:
+            "à celle qui libère par l'établissement du mantra de dix syllabes",
           words: [
-            { tibetan: "ཡི་གེ་བཅུ་པའི་", phonetics: "yi gué tchou peï", translation: "10 syllabes" },
+            {
+              tibetan: "ཡི་གེ་བཅུ་པའི་",
+              phonetics: "yi gué tchou peï",
+              translation: "10 syllabes",
+            },
             { tibetan: "ངག་ནི་", phonetics: "gnak ni", translation: "mantra" },
-            { tibetan: "བཀོད་པའི།", phonetics: "keu peï", translation: "l'établissement" },
+            {
+              tibetan: "བཀོད་པའི།",
+              phonetics: "keu peï",
+              translation: "l'établissement",
+            },
           ],
         },
         {
@@ -1054,10 +1946,18 @@ export const louangeTara: PracticeText = {
           phonetics: "rik pa / houng / lé / dreul ma nyi ma",
           translation: "et par HOUNG avec le mantra de sagesse.",
           words: [
-            { tibetan: "རིག་པ་", phonetics: "rik pa", translation: "de sagesse" },
+            {
+              tibetan: "རིག་པ་",
+              phonetics: "rik pa",
+              translation: "de sagesse",
+            },
             { tibetan: "ཧཱུྃ་", phonetics: "houng", translation: "HOUNG" },
             { tibetan: "ལས་", phonetics: "lé", translation: "par" },
-            { tibetan: "སྒྲོལ་མ་ཉིད་མ།", phonetics: "dreul ma nyi ma", translation: "celle qui libère" },
+            {
+              tibetan: "སྒྲོལ་མ་ཉིད་མ།",
+              phonetics: "dreul ma nyi ma",
+              translation: "celle qui libère",
+            },
           ],
         },
         // Louange 17
@@ -1077,10 +1977,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel / tou reï / chap ni / dap pé",
           translation: "Je rends hommage à TOURÉ,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
             { tibetan: "ཏུ་རེའི་", phonetics: "tou reï", translation: "TOURÉ" },
-            { tibetan: "ཞབས་ནི་", phonetics: "chap ni", translation: "du pied" },
-            { tibetan: "བརྡབས་པས།", phonetics: "dap pé", translation: "frappe" },
+            {
+              tibetan: "ཞབས་ནི་",
+              phonetics: "chap ni",
+              translation: "du pied",
+            },
+            {
+              tibetan: "བརྡབས་པས།",
+              phonetics: "dap pé",
+              translation: "frappe",
+            },
           ],
         },
         {
@@ -1090,10 +2002,26 @@ export const louangeTara: PracticeText = {
           phonetics: "houng gui / nam peï / sa peun / nyi ma",
           translation: "celle dont l'aspect essentiel prend la forme de HOUNG,",
           words: [
-            { tibetan: "ཧཱུྃ་གི་", phonetics: "houng gui", translation: "de HOUNG" },
-            { tibetan: "རྣམ་པའི་", phonetics: "nam peï", translation: "l'aspect" },
-            { tibetan: "ས་བོན་", phonetics: "sa peun", translation: "essentiel" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle dont" },
+            {
+              tibetan: "ཧཱུྃ་གི་",
+              phonetics: "houng gui",
+              translation: "de HOUNG",
+            },
+            {
+              tibetan: "རྣམ་པའི་",
+              phonetics: "nam peï",
+              translation: "l'aspect",
+            },
+            {
+              tibetan: "ས་བོན་",
+              phonetics: "sa peun",
+              translation: "essentiel",
+            },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "celle dont",
+            },
           ],
         },
         {
@@ -1101,11 +2029,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "རི་རབ་མན་དཱ་ར་དང་འབིགས་བྱེད།",
           phonetics: "ri rap / men da ra tang / bik djé",
-          translation: "qui frappe du pied et ébranle les êtres des trois mondes,",
+          translation:
+            "qui frappe du pied et ébranle les êtres des trois mondes,",
           words: [
-            { tibetan: "རི་རབ་", phonetics: "ri rap", translation: "le Mont-Mérou" },
-            { tibetan: "མན་དཱ་ར་དང་", phonetics: "men da ra tang", translation: "le Mandara et" },
-            { tibetan: "འབིགས་བྱེད།", phonetics: "bik djé", translation: "le Bikdjé" },
+            {
+              tibetan: "རི་རབ་",
+              phonetics: "ri rap",
+              translation: "le Mont-Mérou",
+            },
+            {
+              tibetan: "མན་དཱ་ར་དང་",
+              phonetics: "men da ra tang",
+              translation: "le Mandara et",
+            },
+            {
+              tibetan: "འབིགས་བྱེད།",
+              phonetics: "bik djé",
+              translation: "le Bikdjé",
+            },
           ],
         },
         {
@@ -1115,10 +2056,22 @@ export const louangeTara: PracticeText = {
           phonetics: "djik ten / soum nam / yo oua / nyi ma",
           translation: "le Mont-Mérou, le Mandara, le Bikdjé.",
           words: [
-            { tibetan: "འཇིག་རྟན་", phonetics: "djik ten", translation: "les mondes" },
-            { tibetan: "གསུམ་རྣམས་", phonetics: "soum nam", translation: "trois" },
+            {
+              tibetan: "འཇིག་རྟན་",
+              phonetics: "djik ten",
+              translation: "les mondes",
+            },
+            {
+              tibetan: "གསུམ་རྣམས་",
+              phonetics: "soum nam",
+              translation: "trois",
+            },
             { tibetan: "གཡོ་བ་", phonetics: "yo oua", translation: "ébranle" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle dont" },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "celle dont",
+            },
           ],
         },
         // Louange 18
@@ -1136,11 +2089,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ལྷ་ཡི་མཚོ་ཡི་རྣམ་པའི།",
           phonetics: "tcha tsel / lha yi tso yi / nam peï",
-          translation: "Je rends hommage à celle qui détient le symbole qui ressemble au lac des dieux,",
+          translation:
+            "Je rends hommage à celle qui détient le symbole qui ressemble au lac des dieux,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ལྷ་ཡི་མཚོ་ཡི་", phonetics: "lha yi tso yi", translation: "lac des dieux" },
-            { tibetan: "རྣམ་པའི།", phonetics: "nam peï", translation: "qui ressemble" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ལྷ་ཡི་མཚོ་ཡི་",
+              phonetics: "lha yi tso yi",
+              translation: "lac des dieux",
+            },
+            {
+              tibetan: "རྣམ་པའི།",
+              phonetics: "nam peï",
+              translation: "qui ressemble",
+            },
           ],
         },
         {
@@ -1151,9 +2117,21 @@ export const louangeTara: PracticeText = {
           translation: "marqué de la biche,",
           words: [
             { tibetan: "རི་དྭགས་", phonetics: "ri dak", translation: "biche" },
-            { tibetan: "རྟགས་ཅན་", phonetics: "tak tchen", translation: "marqué" },
-            { tibetan: "ཕྱག་ན་", phonetics: "tcha na", translation: "dans sa main" },
-            { tibetan: "བསྣམས་མ།", phonetics: "nam ma", translation: "celle qui détient" },
+            {
+              tibetan: "རྟགས་ཅན་",
+              phonetics: "tak tchen",
+              translation: "marqué",
+            },
+            {
+              tibetan: "ཕྱག་ན་",
+              phonetics: "tcha na",
+              translation: "dans sa main",
+            },
+            {
+              tibetan: "བསྣམས་མ།",
+              phonetics: "nam ma",
+              translation: "celle qui détient",
+            },
           ],
         },
         {
@@ -1164,9 +2142,17 @@ export const louangeTara: PracticeText = {
           translation: "celle qui par la récitation redoublée de TARA",
           words: [
             { tibetan: "ཏཱ་ར་", phonetics: "ta ra", translation: "TARA" },
-            { tibetan: "གཉིས་བརྗོད་", phonetics: "nyi djeu", translation: "récitation redoublée" },
+            {
+              tibetan: "གཉིས་བརྗོད་",
+              phonetics: "nyi djeu",
+              translation: "récitation redoublée",
+            },
             { tibetan: "ཕཊ་", phonetics: "phet", translation: "PHET" },
-            { tibetan: "ཀྱི་ཡི་གེས།", phonetics: "kyi yi gué", translation: "syllabe" },
+            {
+              tibetan: "ཀྱི་ཡི་གེས།",
+              phonetics: "kyi yi gué",
+              translation: "syllabe",
+            },
           ],
         },
         {
@@ -1174,11 +2160,24 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "དུག་རྣམས་མ་ལུས་པར་ནི་སེལ་མ།",
           phonetics: "touk nam / ma lu par ni / sel ma",
-          translation: "avec la syllabe PHET dissipe complètement tous les poisons.",
+          translation:
+            "avec la syllabe PHET dissipe complètement tous les poisons.",
           words: [
-            { tibetan: "དུག་རྣམས་", phonetics: "touk nam", translation: "tous les poisons" },
-            { tibetan: "མ་ལུས་པར་ནི་", phonetics: "ma lu par ni", translation: "sans exception" },
-            { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui dissipe" },
+            {
+              tibetan: "དུག་རྣམས་",
+              phonetics: "touk nam",
+              translation: "tous les poisons",
+            },
+            {
+              tibetan: "མ་ལུས་པར་ནི་",
+              phonetics: "ma lu par ni",
+              translation: "sans exception",
+            },
+            {
+              tibetan: "སེལ་མ།",
+              phonetics: "sel ma",
+              translation: "celle qui dissipe",
+            },
           ],
         },
         // Louange 19
@@ -1187,7 +2186,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "19. Dreulma Doukgnel Seldjéma - སྒྲོལ་མ་སྡུ་བསྔལ་སེལ་བྱེད་མ་",
+          translation:
+            "19. Dreulma Doukgnel Seldjéma - སྒྲོལ་མ་སྡུ་བསྔལ་སེལ་བྱེད་མ་",
           words: [],
           src: "/21Tara/Tara19.jpg",
         },
@@ -1196,10 +2196,19 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ལྷ་ཡི་ཚོགས་རྣམས་རྒྱལ་པོ།",
           phonetics: "tcha tsel / lha yi tso nam / gyal po",
-          translation: "Je rends hommage à celle que vénèrent le roi des dieux,",
+          translation:
+            "Je rends hommage à celle que vénèrent le roi des dieux,",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "ལྷ་ཡི་ཚོགས་རྣམས་", phonetics: "lha yi tso nam", translation: "assemblée des dieux" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "ལྷ་ཡི་ཚོགས་རྣམས་",
+              phonetics: "lha yi tso nam",
+              translation: "assemblée des dieux",
+            },
             { tibetan: "རྒྱལ་པོ།", phonetics: "gyal po", translation: "roi" },
           ],
         },
@@ -1210,10 +2219,22 @@ export const louangeTara: PracticeText = {
           phonetics: "lha tang / mi am tchi / yi / ten ma",
           translation: "les déva et les spectres quels qu'ils soient,",
           words: [
-            { tibetan: "ལྷ་དང་", phonetics: "lha tang", translation: "les déva et" },
-            { tibetan: "མིའམ་ཅི་", phonetics: "mi am tchi", translation: "spectres quels qu'ils soient" },
+            {
+              tibetan: "ལྷ་དང་",
+              phonetics: "lha tang",
+              translation: "les déva et",
+            },
+            {
+              tibetan: "མིའམ་ཅི་",
+              phonetics: "mi am tchi",
+              translation: "spectres quels qu'ils soient",
+            },
             { tibetan: "ཡིས་", phonetics: "yi", translation: "par" },
-            { tibetan: "བསྟེན་མ།", phonetics: "ten ma", translation: "celle que vénèrent" },
+            {
+              tibetan: "བསྟེན་མ།",
+              phonetics: "ten ma",
+              translation: "celle que vénèrent",
+            },
           ],
         },
         {
@@ -1223,10 +2244,22 @@ export const louangeTara: PracticeText = {
           phonetics: "kun né / go tcha / ga oueï / dji kyi",
           translation: "celle qui, par son armure et la joie qu'elle diffuse,",
           words: [
-            { tibetan: "ཀུན་ནས་", phonetics: "kun né", translation: "en tous lieux" },
+            {
+              tibetan: "ཀུན་ནས་",
+              phonetics: "kun né",
+              translation: "en tous lieux",
+            },
             { tibetan: "གོ་ཆ་", phonetics: "go tcha", translation: "armure" },
-            { tibetan: "དགའ་བའི་", phonetics: "ga oueï", translation: "la joie" },
-            { tibetan: "བརྗིད་ཀྱིས།", phonetics: "dji kyi", translation: "par sa splendeur" },
+            {
+              tibetan: "དགའ་བའི་",
+              phonetics: "ga oueï",
+              translation: "la joie",
+            },
+            {
+              tibetan: "བརྗིད་ཀྱིས།",
+              phonetics: "dji kyi",
+              translation: "par sa splendeur",
+            },
           ],
         },
         {
@@ -1236,10 +2269,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tseu tang / mi lam / gnen pa / sel ma",
           translation: "élimine les conflits et les mauvais rêves.",
           words: [
-            { tibetan: "རྩོད་དང་", phonetics: "tseu tang", translation: "les conflits et" },
-            { tibetan: "རྨི་ལམ་", phonetics: "mi lam", translation: "les rêves" },
+            {
+              tibetan: "རྩོད་དང་",
+              phonetics: "tseu tang",
+              translation: "les conflits et",
+            },
+            {
+              tibetan: "རྨི་ལམ་",
+              phonetics: "mi lam",
+              translation: "les rêves",
+            },
             { tibetan: "ངན་པ་", phonetics: "gnen pa", translation: "mauvais" },
-            { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui élimine" },
+            {
+              tibetan: "སེལ་མ།",
+              phonetics: "sel ma",
+              translation: "celle qui élimine",
+            },
           ],
         },
         // Louange 20
@@ -1248,7 +2293,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "20. Dreulma Ngeudroup Djoungnéma - སྒྲོལ་མ་དངོས་གྲུབ་འབྱུང་གནས་མ་",
+          translation:
+            "20. Dreulma Ngeudroup Djoungnéma - སྒྲོལ་མ་དངོས་གྲུབ་འབྱུང་གནས་མ་",
           words: [],
           src: "/21Tara/Tara20.jpg",
         },
@@ -1257,12 +2303,21 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་ཉི་མ་ཟླ་བ་རྒྱས་པའི།",
           phonetics: "tcha tsel / nyi ma / da oua / gyé peï",
-          translation: "Je rends hommage à celle qui illumine par ses deux yeux de soleil",
+          translation:
+            "Je rends hommage à celle qui illumine par ses deux yeux de soleil",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
             { tibetan: "ཉི་མ་", phonetics: "nyi ma", translation: "soleil" },
             { tibetan: "ཟླ་བ་", phonetics: "da oua", translation: "lune" },
-            { tibetan: "རྒྱས་པའི།", phonetics: "gyé peï", translation: "pleine" },
+            {
+              tibetan: "རྒྱས་པའི།",
+              phonetics: "gyé peï",
+              translation: "pleine",
+            },
           ],
         },
         {
@@ -1272,10 +2327,22 @@ export const louangeTara: PracticeText = {
           phonetics: "tchen nyi po la / eu rap / sel ma",
           translation: "au zénith et de pleine lune,",
           words: [
-            { tibetan: "སྤྱན་གཉིས་པོ་", phonetics: "tchen nyi po", translation: "ses deux yeux" },
+            {
+              tibetan: "སྤྱན་གཉིས་པོ་",
+              phonetics: "tchen nyi po",
+              translation: "ses deux yeux",
+            },
             { tibetan: "ལ་", phonetics: "la", translation: "par" },
-            { tibetan: "འོད་རབ་", phonetics: "eu rap", translation: "lumière intense" },
-            { tibetan: "གསལ་མ།", phonetics: "sel ma", translation: "celle qui illumine" },
+            {
+              tibetan: "འོད་རབ་",
+              phonetics: "eu rap",
+              translation: "lumière intense",
+            },
+            {
+              tibetan: "གསལ་མ།",
+              phonetics: "sel ma",
+              translation: "celle qui illumine",
+            },
           ],
         },
         {
@@ -1286,8 +2353,16 @@ export const louangeTara: PracticeText = {
           translation: "celle qui par le redoublement de HARA et TUTTARA",
           words: [
             { tibetan: "ཧ་ར་", phonetics: "ha ra", translation: "HARA" },
-            { tibetan: "གཉིས་བརྗོད་", phonetics: "nyi djeu", translation: "redoublement" },
-            { tibetan: "ཏུཏྟཱ་ར་", phonetics: "tutta ra", translation: "TUTTARA" },
+            {
+              tibetan: "གཉིས་བརྗོད་",
+              phonetics: "nyi djeu",
+              translation: "redoublement",
+            },
+            {
+              tibetan: "ཏུཏྟཱ་ར་",
+              phonetics: "tutta ra",
+              translation: "TUTTARA",
+            },
             { tibetan: "ཡིས།", phonetics: "yi", translation: "par" },
           ],
         },
@@ -1298,10 +2373,26 @@ export const louangeTara: PracticeText = {
           phonetics: "shin tou / drak peuï / rim né / sel ma",
           translation: "endigue les épidémies les plus redoutables.",
           words: [
-            { tibetan: "ཤིན་ཏུ་", phonetics: "shin tou", translation: "les plus" },
-            { tibetan: "དྲག་པོའི་", phonetics: "drak peuï", translation: "redoutables" },
-            { tibetan: "རིམས་ནད་", phonetics: "rim né", translation: "épidémies" },
-            { tibetan: "སེལ་མ།", phonetics: "sel ma", translation: "celle qui endigue" },
+            {
+              tibetan: "ཤིན་ཏུ་",
+              phonetics: "shin tou",
+              translation: "les plus",
+            },
+            {
+              tibetan: "དྲག་པོའི་",
+              phonetics: "drak peuï",
+              translation: "redoutables",
+            },
+            {
+              tibetan: "རིམས་ནད་",
+              phonetics: "rim né",
+              translation: "épidémies",
+            },
+            {
+              tibetan: "སེལ་མ།",
+              phonetics: "sel ma",
+              translation: "celle qui endigue",
+            },
           ],
         },
         // Louange 21
@@ -1310,7 +2401,8 @@ export const louangeTara: PracticeText = {
           type: "tara-stance-header",
           tibetan: "",
           phonetics: "",
-          translation: "21. Dreulma Yongsou Dzokjéma - སྒྲོལ་མ་ཡོངས་སུ་རྫོགས་བྱེད་མ་",
+          translation:
+            "21. Dreulma Yongsou Dzokjéma - སྒྲོལ་མ་ཡོངས་སུ་རྫོགས་བྱེད་མ་",
           words: [],
           src: "/21Tara/Tara21.jpg",
         },
@@ -1319,12 +2411,29 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "ཕྱག་འཚལ་དེ་ཉིད་གསུམ་རྣམས་བཀོད་པས།",
           phonetics: "tcha tsel / té nyi / soum nam / keu pé",
-          translation: "Je rends hommage à celle qui par l'établissement des trois syllabes essentielles",
+          translation:
+            "Je rends hommage à celle qui par l'établissement des trois syllabes essentielles",
           words: [
-            { tibetan: "ཕྱག་འཚལ་", phonetics: "tcha tsel", translation: "je rends hommage" },
-            { tibetan: "དེ་ཉིད་", phonetics: "té nyi", translation: "essentielles" },
-            { tibetan: "གསུམ་རྣམས་", phonetics: "soum nam", translation: "trois syllabes" },
-            { tibetan: "བཀོད་པས།", phonetics: "keu pé", translation: "l'établissement" },
+            {
+              tibetan: "ཕྱག་འཚལ་",
+              phonetics: "tcha tsel",
+              translation: "je rends hommage",
+            },
+            {
+              tibetan: "དེ་ཉིད་",
+              phonetics: "té nyi",
+              translation: "essentielles",
+            },
+            {
+              tibetan: "གསུམ་རྣམས་",
+              phonetics: "soum nam",
+              translation: "trois syllabes",
+            },
+            {
+              tibetan: "བཀོད་པས།",
+              phonetics: "keu pé",
+              translation: "l'établissement",
+            },
           ],
         },
         {
@@ -1334,10 +2443,26 @@ export const louangeTara: PracticeText = {
           phonetics: "chi oueï / thou tang / yang tak / den ma",
           translation: "détient authentiquement le pouvoir de pacification,",
           words: [
-            { tibetan: "ཞི་བའི་", phonetics: "chi oueï", translation: "de pacification" },
-            { tibetan: "མཐུ་དང་", phonetics: "thou tang", translation: "le pouvoir" },
-            { tibetan: "ཡང་དག་", phonetics: "yang tak", translation: "authentiquement" },
-            { tibetan: "ལྡན་མ།", phonetics: "den ma", translation: "celle qui détient" },
+            {
+              tibetan: "ཞི་བའི་",
+              phonetics: "chi oueï",
+              translation: "de pacification",
+            },
+            {
+              tibetan: "མཐུ་དང་",
+              phonetics: "thou tang",
+              translation: "le pouvoir",
+            },
+            {
+              tibetan: "ཡང་དག་",
+              phonetics: "yang tak",
+              translation: "authentiquement",
+            },
+            {
+              tibetan: "ལྡན་མ།",
+              phonetics: "den ma",
+              translation: "celle qui détient",
+            },
           ],
         },
         {
@@ -1347,10 +2472,26 @@ export const louangeTara: PracticeText = {
           phonetics: "deun tang / ro lang / neu djin / tso nam",
           translation: "celle qui est la sublime TOURÉ",
           words: [
-            { tibetan: "གདོན་དང་", phonetics: "deun tang", translation: "des démons et" },
-            { tibetan: "རོ་ལངས་", phonetics: "ro lang", translation: "des zombies" },
-            { tibetan: "གནོད་སྦྱིན་", phonetics: "neu djin", translation: "des esprits malfaisants" },
-            { tibetan: "ཚོགས་རྣམས།", phonetics: "tso nam", translation: "l'assemblée" },
+            {
+              tibetan: "གདོན་དང་",
+              phonetics: "deun tang",
+              translation: "des démons et",
+            },
+            {
+              tibetan: "རོ་ལངས་",
+              phonetics: "ro lang",
+              translation: "des zombies",
+            },
+            {
+              tibetan: "གནོད་སྦྱིན་",
+              phonetics: "neu djin",
+              translation: "des esprits malfaisants",
+            },
+            {
+              tibetan: "ཚོགས་རྣམས།",
+              phonetics: "tso nam",
+              translation: "l'assemblée",
+            },
           ],
         },
         {
@@ -1358,12 +2499,25 @@ export const louangeTara: PracticeText = {
           type: "normal",
           tibetan: "འཇོམས་པ་ཏུ་རེ་རབ་མཆོག་ཉིད་མ།",
           phonetics: "djom pa / tou ré / rap tcho / nyi ma",
-          translation: "qui triomphe des démons, des zombies et des esprits malfaisants.",
+          translation:
+            "qui triomphe des démons, des zombies et des esprits malfaisants.",
           words: [
-            { tibetan: "འཇོམས་པ་", phonetics: "djom pa", translation: "triomphe" },
+            {
+              tibetan: "འཇོམས་པ་",
+              phonetics: "djom pa",
+              translation: "triomphe",
+            },
             { tibetan: "ཏུ་རེ་", phonetics: "tou ré", translation: "TOURÉ" },
-            { tibetan: "རབ་མཆོག་", phonetics: "rap tcho", translation: "sublime" },
-            { tibetan: "ཉིད་མ།", phonetics: "nyi ma", translation: "celle qui" },
+            {
+              tibetan: "རབ་མཆོག་",
+              phonetics: "rap tcho",
+              translation: "sublime",
+            },
+            {
+              tibetan: "ཉིད་མ།",
+              phonetics: "nyi ma",
+              translation: "celle qui",
+            },
           ],
         },
       ],
@@ -1379,8 +2533,16 @@ export const louangeTara: PracticeText = {
           phonetics: "tsa oueï gna kyi / teu pa di / tang",
           translation: "Cette louange est composée des mantras-racines",
           words: [
-            { tibetan: "རྩ་བའི་སྔགས་ཀྱི་", phonetics: "tsa oueï gna kyi", translation: "mantras-racines" },
-            { tibetan: "བསྟོད་པ་འདི་", phonetics: "teu pa di", translation: "cette louange" },
+            {
+              tibetan: "རྩ་བའི་སྔགས་ཀྱི་",
+              phonetics: "tsa oueï gna kyi",
+              translation: "mantras-racines",
+            },
+            {
+              tibetan: "བསྟོད་པ་འདི་",
+              phonetics: "teu pa di",
+              translation: "cette louange",
+            },
             { tibetan: "དང༌།", phonetics: "tang", translation: "et" },
           ],
         },
@@ -1391,8 +2553,16 @@ export const louangeTara: PracticeText = {
           phonetics: "tcha tsel oua ni / nyi shou tsa tchik",
           translation: "et des vingt et un hommages.",
           words: [
-            { tibetan: "ཕྱག་འཚལ་བ་ནི་", phonetics: "tcha tsel oua ni", translation: "hommages" },
-            { tibetan: "ཉི་ཤུ་རྩ་གཅིག", phonetics: "nyi shou tsa tchik", translation: "21" },
+            {
+              tibetan: "ཕྱག་འཚལ་བ་ནི་",
+              phonetics: "tcha tsel oua ni",
+              translation: "hommages",
+            },
+            {
+              tibetan: "ཉི་ཤུ་རྩ་གཅིག",
+              phonetics: "nyi shou tsa tchik",
+              translation: "21",
+            },
           ],
         },
       ],

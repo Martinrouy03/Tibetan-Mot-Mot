@@ -394,6 +394,7 @@ export default function TextPage() {
     textId === "pratique-chenrezik-thoungma" ||
     textId === "pratique-chenrezik-kibi-en" ||
     textId === "souhaits-samantabhadra" ||
+    textId === "refuge" ||
     textId === "sojong" ||
     textId === "prieres-longue-vie" ||
     textId === "long-life-prayers-en" ||
@@ -1618,20 +1619,24 @@ export default function TextPage() {
                                     className="phrase-container phrase-no-interact"
                                   >
                                     <button
-                                      className="repeat-btn"
-                                      onClick={() =>
-                                        document
-                                          .querySelector(
-                                            `[data-phrase-id="${phrase.targetId}"]`,
-                                          )
-                                          ?.scrollIntoView({
-                                            behavior: "smooth",
-                                            block: "center",
-                                          })
-                                      }
+                                      className="scroll-top-btn"
+                                      onClick={() => {
+                                        const target = document.querySelector(
+                                          `[data-phrase-id="${phrase.targetId}"]`,
+                                        );
+                                        const sectionEl = target?.closest(".section");
+                                        if (sectionEl && sectionEl.querySelector("[data-phrase-id]") === target) {
+                                          sectionEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                                        } else {
+                                          target?.scrollIntoView({ behavior: "smooth", block: "center" });
+                                        }
+                                      }}
                                     >
-                                      ↑ {phrase.translation}
+                                      ↑
                                     </button>
+                                    {phrase.translation && (
+                                      <div className="repeat-btn-label">{phrase.translation}</div>
+                                    )}
                                   </div>
                                 );
                               }
@@ -2060,7 +2065,7 @@ export default function TextPage() {
               ← Retour aux textes
             </button>
           )}
-          {textId === "trois-amoncellements" && (
+          {(textId === "trois-amoncellements" || textId === "refuge") && (
             <button
               className="nav-btn"
               onClick={() => {
