@@ -7,6 +7,17 @@ interface AudioPlayerProps {
   src: string;
 }
 
+// Le lecteur ne se replie que sur smartphone ; même critère que le CSS
+const PHONE_QUERY = '(max-width: 600px), (max-height: 500px) and (orientation: landscape)';
+
+const SPEEDS = [0.8, 1, 1.2, 1.5, 1.8];
+const SPEED_KEY = 'ui.audioRate';
+
+function loadSpeed(): number {
+  const v = Number(localStorage.getItem(SPEED_KEY));
+  return SPEEDS.includes(v) ? v : 1;
+}
+
 function formatTime(seconds: number): string {
   if (!isFinite(seconds)) return '0:00';
   const m = Math.floor(seconds / 60);
@@ -25,7 +36,37 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [loop, setLoop] = useState(false);
+  const [speed, setSpeed] = useState(loadSpeed);
+  const [speedMenuOpen, setSpeedMenuOpen] = useState(false);
+  const speedMenuRef = useRef<HTMLDivElement>(null);
   const collapsed = useAppSelector((s) => s.ui.audioPlayerCollapsed);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    // defaultPlaybackRate survit au changement de piste, playbackRate non
+    audio.defaultPlaybackRate = speed;
+    audio.playbackRate = speed;
+  }, [speed, src]);
+
+  useEffect(() => {
+    if (collapsed) setSpeedMenuOpen(false);
+  }, [collapsed]);
+
+  useEffect(() => {
+    if (!speedMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (!speedMenuRef.current?.contains(e.target as Node)) setSpeedMenuOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => document.removeEventListener('pointerdown', onPointerDown);
+  }, [speedMenuOpen]);
+
+  const chooseSpeed = (s: number) => {
+    setSpeed(s);
+    localStorage.setItem(SPEED_KEY, String(s));
+    setSpeedMenuOpen(false);
+  };
 
   const clearHideTimer = useCallback(() => {
     if (hideTimer.current !== null) {
@@ -36,6 +77,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
 
   const startHideTimer = useCallback(() => {
     clearHideTimer();
+    if (!window.matchMedia(PHONE_QUERY).matches) return;
     hideTimer.current = window.setTimeout(() => {
       hideTimer.current = null;
       dispatch(setAudioPlayerCollapsed(true));
@@ -80,9 +122,10 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   }, [clearHideTimer]);
 
   useEffect(() => {
+    const phoneMq = window.matchMedia(PHONE_QUERY);
     const handleScroll = () => {
       const y = window.scrollY;
-      if (y > lastScrollY.current + 8) {
+      if (phoneMq.matches && y > lastScrollY.current + 8) {
         clearHideTimer();
         dispatch(setAudioPlayerCollapsed(true));
       } else if (y < lastScrollY.current - 8) {
@@ -91,9 +134,18 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       }
       lastScrollY.current = y;
     };
+    // Passage en mode tablette/desktop (rotation, redimensionnement) : réafficher le lecteur
+    const handleMqChange = () => {
+      if (!phoneMq.matches) {
+        clearHideTimer();
+        dispatch(setAudioPlayerCollapsed(false));
+      }
+    };
     window.addEventListener('scroll', handleScroll, { passive: true });
+    phoneMq.addEventListener('change', handleMqChange);
     return () => {
       window.removeEventListener('scroll', handleScroll);
+      phoneMq.removeEventListener('change', handleMqChange);
       dispatch(setAudioPlayerCollapsed(false));
     };
   }, [dispatch, clearHideTimer]);
@@ -199,6 +251,31 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
               onClick={toggleLoop}
               aria-label="Lecture en boucle"
             >⟳</button>
+            <div className="audio-speed" ref={speedMenuRef}>
+              <button
+                className={`audio-speed-btn${speed !== 1 ? ' audio-speed-active' : ''}`}
+                onClick={() => setSpeedMenuOpen((o) => !o)}
+                aria-label="Vitesse de lecture"
+                aria-expanded={speedMenuOpen}
+              >
+                {speed}×
+              </button>
+              {speedMenuOpen && (
+                <div className="audio-speed-menu" role="menu">
+                  {[...SPEEDS].reverse().map((s) => (
+                    <button
+                      key={s}
+                      role="menuitemradio"
+                      aria-checked={s === speed}
+                      className={`audio-speed-option${s === speed ? ' audio-speed-option-current' : ''}`}
+                      onClick={() => chooseSpeed(s)}
+                    >
+                      {s}×
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
           </div>
           <span className="audio-time">−{formatTime(remaining)}</span>
         </div>
