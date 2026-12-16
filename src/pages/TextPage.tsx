@@ -579,13 +579,11 @@ export default function TextPage() {
       document.querySelectorAll<HTMLElement>(".lt-tara-pair"),
     );
     if (taraPairs.length > 0) {
-      const racine = document.getElementById("lt-mantra-racine");
-      const stances = racine ? [racine, ...taraPairs] : taraPairs;
       const headerHeight = (document.querySelector<HTMLElement>(".header") ?? document.querySelector<HTMLElement>("header"))?.offsetHeight ?? 0;
       const topLine = headerHeight + 4;
       const margin = 30;
 
-      const current = stances.find((el) => {
+      const current = taraPairs.find((el) => {
         const r = el.getBoundingClientRect();
         return r.top <= topLine && r.bottom > topLine;
       });
@@ -602,7 +600,7 @@ export default function TextPage() {
         }
       }
 
-      const next = stances.find((el) => el.getBoundingClientRect().top > topLine);
+      const next = taraPairs.find((el) => el.getBoundingClientRect().top > topLine);
       if (next) {
         window.scrollBy({ top: next.getBoundingClientRect().top - headerHeight, behavior: "smooth" });
         return;

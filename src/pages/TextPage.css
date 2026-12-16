@@ -862,6 +862,18 @@
   margin-bottom: 0;
 }
 
+.section-lt-intro {
+  margin-bottom: 0.5rem;
+}
+
+.section-lt-mantra-racine .lt-tara-right {
+  text-align: center;
+}
+
+.section-lt-mantra-racine .breakdown-words {
+  justify-content: center;
+}
+
 .lt-tara-image {
   flex: 0 0 30%;
 }

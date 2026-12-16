@@ -42,8 +42,16 @@ export const louangeTara: PracticeText = {
     },
     {
       id: "lt-mantra-racine",
-      title: "Mantra-racine",
+      title: "",
       phrases: [
+        {
+          id: "lt-racine-header",
+          type: "tara-stance-header",
+          tibetan: "",
+          phonetics: "",
+          translation: "Mantra-racine",
+          words: [],
+        },
         {
           id: "lt-1",
           type: "normal",
@@ -482,7 +490,7 @@ export const louangeTara: PracticeText = {
           tibetan: "",
           phonetics: "",
           translation:
-            "4. Dreulma Deshin Shegpa Tsouktor Chen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
+            "4. Dreulma Deshinshegpa TsouktorChen - སྒྲོལ་མ་བཞིན་གཤེགས་པའི་གཙུག་ཏོར་ཅན་",
           words: [],
           src: "/21Tara/Tara4.jpg",
         },
@@ -2566,6 +2574,11 @@ export const louangeTara: PracticeText = {
           ],
         },
       ],
+    },
+    {
+      id: "lt-bienfaits",
+      title: "Les bienfaits",
+      phrases: [],
     },
   ],
 };
