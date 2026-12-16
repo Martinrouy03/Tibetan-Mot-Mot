@@ -866,10 +866,12 @@
   margin-bottom: 0.5rem;
 }
 
+.section-lt-intro,
 .section-lt-mantra-racine .lt-tara-right {
   text-align: center;
 }
 
+.section-lt-intro .breakdown-words,
 .section-lt-mantra-racine .breakdown-words {
   justify-content: center;
 }
