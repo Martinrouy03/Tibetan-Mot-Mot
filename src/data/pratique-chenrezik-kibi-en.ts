@@ -2530,7 +2530,7 @@ export const pratiqueChenrezikKibiEn: PracticeText = {
           phonetics: "",
           translation: "",
           words: [],
-          src: "/amitabhaluminous.jpg",
+          src: "/amitabha_surrounded.jpg",
         },
         {
           id: "ch-kibi-en-suk-1",

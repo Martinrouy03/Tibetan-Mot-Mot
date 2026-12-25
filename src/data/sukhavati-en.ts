@@ -20,7 +20,7 @@ export const sukhavatiEn: PracticeText = {
           phonetics: "",
           translation: "",
           words: [],
-          src: "/amitabhaluminous.jpg",
+          src: "/amitabha_surrounded.jpg",
         },
         {
           id: "suk-s1-1",

@@ -2686,7 +2686,7 @@ export const pratiqueChenrezikThoungma: PracticeText = {
           phonetics: "",
           translation: "",
           words: [],
-          src: "/amitabhaluminous.jpg",
+          src: "/amitabha_surrounded.jpg",
         },
         {
           id: "dw-emaho",
