@@ -63,7 +63,13 @@ const uiSlice = createSlice({
       if (!action.payload) state.audioPlayerVisible = false;
     },
     toggleAudioPlayer(state) {
+      // Lecteur replié (smartphone) : le haut-parleur le fait remonter au lieu de le fermer
+      if (state.audioPlayerVisible && state.audioPlayerCollapsed) {
+        state.audioPlayerCollapsed = false;
+        return;
+      }
       state.audioPlayerVisible = !state.audioPlayerVisible;
+      state.audioPlayerCollapsed = false;
     },
     setAudioPlayerCollapsed(state, action: PayloadAction<boolean>) {
       state.audioPlayerCollapsed = action.payload;

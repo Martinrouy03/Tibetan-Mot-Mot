@@ -81,7 +81,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     hideTimer.current = window.setTimeout(() => {
       hideTimer.current = null;
       dispatch(setAudioPlayerCollapsed(true));
-    }, 3000);
+    }, 500);
   }, [dispatch, clearHideTimer]);
 
   const handlePlayerPointerDown = useCallback(() => {
@@ -125,12 +125,10 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     const phoneMq = window.matchMedia(PHONE_QUERY);
     const handleScroll = () => {
       const y = window.scrollY;
+      // Repli au défilement vers le bas ; le lecteur ne remonte qu'à la pause ou via le bouton haut-parleur
       if (phoneMq.matches && y > lastScrollY.current + 8) {
         clearHideTimer();
         dispatch(setAudioPlayerCollapsed(true));
-      } else if (y < lastScrollY.current - 8) {
-        clearHideTimer();
-        dispatch(setAudioPlayerCollapsed(false));
       }
       lastScrollY.current = y;
     };
@@ -192,12 +190,13 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       audio.pause();
       setPlaying(false);
       clearHideTimer();
+      dispatch(setAudioPlayerCollapsed(false));
     } else {
       audio.play();
       setPlaying(true);
       startHideTimer();
     }
-  }, [playing, clearHideTimer, startHideTimer]);
+  }, [playing, clearHideTimer, startHideTimer, dispatch]);
 
   const seekToX = useCallback((clientX: number, rect: DOMRect) => {
     const audio = audioRef.current;
