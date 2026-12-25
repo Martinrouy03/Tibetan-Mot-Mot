@@ -393,7 +393,6 @@ export default function TextPage() {
     textId === "pratique-chenrezik-en" ||
     textId === "pratique-chenrezik-thoungma" ||
     textId === "pratique-chenrezik-kibi-en" ||
-    textId === "souhaits-samantabhadra" ||
     textId === "refuge" ||
     textId === "sojong" ||
     textId === "prieres-longue-vie" ||
@@ -1548,6 +1547,12 @@ export default function TextPage() {
 
                               if (phrase.type === "space") {
                                 return <div key={phrase.id} style={{ height: "1rem" }} />;
+                              }
+
+                              if (phrase.type === "stance-title") {
+                                return (
+                                  <h3 key={phrase.id} className="lt-tara-title stance-title">[{phrase.translation}]</h3>
+                                );
                               }
 
                               if (phrase.type === "tara-stance-header") {

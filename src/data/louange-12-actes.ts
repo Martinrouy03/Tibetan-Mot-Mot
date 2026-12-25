@@ -228,12 +228,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-1",
-      title: "1. Entrée dans la matrice",
-      phrases: [
+        {
+          id: "la-act-1-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "1. Entrée dans la matrice",
+          words: [],
+        },
         {
           id: "la-2-1",
           type: "normal",
@@ -345,12 +347,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-2",
-      title: "2. Naissance",
-      phrases: [
+        {
+          id: "la-act-2-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "2. Naissance",
+          words: [],
+        },
         {
           id: "la-3-1",
           type: "normal",
@@ -469,12 +473,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-3",
-      title: "3. Maîtrise des arts",
-      phrases: [
+        {
+          id: "la-act-3-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "3. Maîtrise des arts",
+          words: [],
+        },
         {
           id: "la-4-1",
           type: "normal",
@@ -571,12 +577,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-4",
-      title: "4. Vie de prince",
-      phrases: [
+        {
+          id: "la-act-4-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "4. Vie de prince",
+          words: [],
+        },
         {
           id: "la-5-1",
           type: "normal",
@@ -685,12 +693,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-5",
-      title: "5. Renoncement",
-      phrases: [
+        {
+          id: "la-act-5-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "5. Renoncement",
+          words: [],
+        },
         {
           id: "la-6-1",
           type: "normal",
@@ -801,12 +811,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-6",
-      title: "6. Ascèse",
-      phrases: [
+        {
+          id: "la-act-6-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "6. Ascèse",
+          words: [],
+        },
         {
           id: "la-7-1",
           type: "normal",
@@ -925,12 +937,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-7",
-      title: "7. Éveil",
-      phrases: [
+        {
+          id: "la-act-7-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "7. Éveil",
+          words: [],
+        },
         {
           id: "la-8-1",
           type: "normal",
@@ -1027,12 +1041,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-8",
-      title: "8. Mise en branle de la roue du Dharma",
-      phrases: [
+        {
+          id: "la-act-8-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "8. Mise en branle de la roue du Dharma",
+          words: [],
+        },
         {
           id: "la-9-1",
           type: "normal",
@@ -1137,12 +1153,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-9",
-      title: "9. Vaincre les contradicteurs",
-      phrases: [
+        {
+          id: "la-act-9-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "9. Vaincre les contradicteurs",
+          words: [],
+        },
         {
           id: "la-10-1",
           type: "normal",
@@ -1249,12 +1267,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-10",
-      title: "10. Manifestation des miracles",
-      phrases: [
+        {
+          id: "la-act-10-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "10. Manifestation des miracles",
+          words: [],
+        },
         {
           id: "la-11-1",
           type: "normal",
@@ -1362,12 +1382,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-11",
-      title: "11. Passage en parinirvana",
-      phrases: [
+        {
+          id: "la-act-11-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "11. Passage en parinirvana",
+          words: [],
+        },
         {
           id: "la-12-1",
           type: "normal",
@@ -1472,12 +1494,14 @@ export const louange12Actes: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "la-act-12",
-      title: "12. Manifestation des reliques",
-      phrases: [
+        {
+          id: "la-act-12-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "12. Manifestation des reliques",
+          words: [],
+        },
         {
           id: "la-13-1",
           type: "normal",

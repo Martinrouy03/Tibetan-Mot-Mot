@@ -114,13 +114,15 @@ export const aspirationsConduiteExcellente: PracticeText = {
     {
       id: "ace-1",
       title: "Prière à sept branches",
-      phrases: [],
-    },
-    {
-      id: "ace-2",
-      title: "Branche de l'hommage",
-      subtitle: true,
       phrases: [
+        {
+          id: "ace-2-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "1. Branche de l'hommage",
+          words: [],
+        },
         {
           id: "ace-hom-1",
           type: "normal",
@@ -551,12 +553,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-3",
-      title: "Branche de l'offrande",
-      phrases: [
+        {
+          id: "ace-3-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "2. Branche de l'offrande",
+          words: [],
+        },
         {
           id: "ace-off-1",
           type: "normal",
@@ -868,13 +872,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-4",
-      title: "Branche de la confession",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-4-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "3. Branche de la confession",
+          words: [],
+        },
         {
           id: "ace-conf-1",
           type: "normal",
@@ -969,13 +974,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-5",
-      title: "Branche de la réjouissance",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-5-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "4. Branche de la réjouissance",
+          words: [],
+        },
         {
           id: "ace-rejo-1",
           type: "normal",
@@ -1088,13 +1094,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-6",
-      title: "Branche de l'exhortation",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-6-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "5. Branche de l'exhortation",
+          words: [],
+        },
         {
           id: "ace-exh-1",
           type: "normal",
@@ -1201,13 +1208,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-7",
-      title: "Branche de la requête",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-7-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "6. Branche de la requête",
+          words: [],
+        },
         {
           id: "ace-req-1",
           type: "normal",
@@ -1306,13 +1314,14 @@ export const aspirationsConduiteExcellente: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-8",
-      title: "Branche de la dédicace",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-8-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "7. Branche de la dédicace",
+          words: [],
+        },
         {
           id: "ace-ded-1",
           type: "normal",
@@ -4497,7 +4506,7 @@ export const aspirationsConduiteExcellente: PracticeText = {
           translation:
             "Dès que j'aurai atteint l'état de bouddha grâce à la conduite excellente,",
           words: [
-            { tibetan: "གང་ཡང་", phonetics: "gang yang", translation: "les" },
+            { tibetan: "གང་ཡང་", phonetics: "gang yang", translation: "quelles qu'elles soient" },
             {
               tibetan: "དུས་གསུམ་",
               phonetics: "du soum",

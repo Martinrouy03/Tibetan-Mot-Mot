@@ -105,13 +105,15 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
     {
       id: "ace-en-s2",
       title: "Seven Branch Prayer",
-      phrases: [],
-    },
-    {
-      id: "ace-en-s3",
-      title: "Branch of Homage",
-      subtitle: true,
       phrases: [
+        {
+          id: "ace-en-s3-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "1. Branch of Homage",
+          words: [],
+        },
         {
           id: "ace-en-hom-1",
           type: "normal",
@@ -476,13 +478,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s4",
-      title: "Branch of Offerings",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s4-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "2. Branch of Offerings",
+          words: [],
+        },
         {
           id: "ace-en-off-1",
           type: "normal",
@@ -755,13 +758,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s5",
-      title: "Branch of Disclosing",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s5-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "3. Branch of Disclosing",
+          words: [],
+        },
         {
           id: "ace-en-conf-1",
           type: "normal",
@@ -854,13 +858,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s6",
-      title: "Branch of Rejoicing",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s6-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "4. Branch of Rejoicing",
+          words: [],
+        },
         {
           id: "ace-en-rejo-1",
           type: "normal",
@@ -956,13 +961,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s7",
-      title: "Branch of Entreating",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s7-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "5. Branch of Entreating",
+          words: [],
+        },
         {
           id: "ace-en-exh-1",
           type: "normal",
@@ -1071,13 +1077,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s8",
-      title: "Branch of Beseeching",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s8-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "6. Branch of Beseeching",
+          words: [],
+        },
         {
           id: "ace-en-req-1",
           type: "normal",
@@ -1191,13 +1198,14 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
             },
           ],
         },
-      ],
-    },
-    {
-      id: "ace-en-s9",
-      title: "Branch of Dedication",
-      subtitle: true,
-      phrases: [
+        {
+          id: "ace-en-s9-title",
+          type: "stance-title" as const,
+          tibetan: "",
+          phonetics: "",
+          translation: "7. Branch of Dedication",
+          words: [],
+        },
         {
           id: "ace-en-ded-1",
           type: "normal",
@@ -3189,10 +3197,10 @@ export const aspirationsConduiteExcellenteEn: PracticeText = {
           phonetics: "gang yang / du soum / chek pai / gyal wa yi",
           translation: "Once I have awakened and attained Buddhahood",
           words: [
-            { tibetan: "གང་ཡང་", phonetics: "gang yang", translation: "[Any]" },
-            { tibetan: "དུས་གསུམ་", phonetics: "du soum", translation: "of past, present and future" },
-            { tibetan: "གཤེགས་པའི་", phonetics: "chek pai", translation: "[those gone to]" },
-            { tibetan: "རྒྱལ་བ་ཡི་", phonetics: "gyal wa yi", translation: "Victorious Ones" },
+            { tibetan: "གང་ཡང་", phonetics: "gang yang", translation: "whatever" },
+            { tibetan: "དུས་གསུམ་", phonetics: "du soum", translation: "past, present and future" },
+            { tibetan: "གཤེགས་པའི་", phonetics: "chek pai", translation: "gone" },
+            { tibetan: "རྒྱལ་བ་ཡི་", phonetics: "gyal wa yi", translation: "of the Victorious Ones" },
           ],
         },
         {

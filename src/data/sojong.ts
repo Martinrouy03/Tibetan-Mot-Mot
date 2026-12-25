@@ -2,16 +2,7 @@ import type { PracticeText, Phrase } from "../types";
 import { louange12Actes } from "./louange-12-actes";
 import { aspirationsConduiteExcellente } from "./aspirations-conduite-excellente";
 
-const sevenBranchIds = [
-  "ace-1",
-  "ace-2",
-  "ace-3",
-  "ace-4",
-  "ace-5",
-  "ace-6",
-  "ace-7",
-  "ace-8",
-];
+const sevenBranchIds = ["ace-1"];
 
 const septBranchesSections = [
   ...aspirationsConduiteExcellente.sections
@@ -27,24 +18,9 @@ const septBranchesSections = [
 const louangeSection = {
   id: "sj-louange",
   title: "Louange aux douze hauts faits du Muni",
-  phrases: louange12Actes.sections.flatMap((section) => {
-    const prefixed: Phrase[] = section.phrases.map((p) => ({
-      ...p,
-      id: `sj-${p.id}`,
-    }));
-    if (section.id.startsWith("la-act-")) {
-      const label: Phrase = {
-        id: `sj-instr-${section.id}`,
-        type: "instructions",
-        tibetan: "",
-        phonetics: "",
-        translation: `[${section.title}]`,
-        words: [],
-      };
-      return [label, ...prefixed];
-    }
-    return prefixed;
-  }),
+  phrases: louange12Actes.sections.flatMap((section) =>
+    section.phrases.map((p): Phrase => ({ ...p, id: `sj-${p.id}` })),
+  ),
 };
 
 export const sojong: PracticeText = {
@@ -1025,7 +1001,7 @@ export const sojong: PracticeText = {
           phonetics:
             "dji tar ngeun gui / dé shin chek pa / dra tchom pa / yang dak par / dzok pai sang gyé",
           translation:
-            "Tous comme les tathagatas-arhats-authentiques-bouddhas-parfaits du passé",
+            "Tout comme les tathagatas-arhats-authentiques-bouddhas-parfaits du passé",
           words: [
             {
               tibetan: "ཇི་ལྟར་",
@@ -1290,7 +1266,7 @@ export const sojong: PracticeText = {
           type: "normal",
           tibetan: "གྲོལ་བར་བྱ་བའི་ཕྱིར་དང༌།",
           phonetics: "dreul war / dja wai / tchir dang",
-          translation: "dans le but de libérer,",
+          translation: "de libérer,",
           words: [
             {
               tibetan: "གྲོལ་བར་",
@@ -1309,7 +1285,7 @@ export const sojong: PracticeText = {
           type: "normal",
           tibetan: "ནད་མེད་པར་བྱ་བའི་ཕྱིར་དང༌།",
           phonetics: "né mé par / dja wai tchir dang",
-          translation: "dans le but de dissiper les maladies,",
+          translation: "de dissiper les maladies,",
           words: [
             {
               tibetan: "ནད་མེད་པར་",
@@ -1328,7 +1304,7 @@ export const sojong: PracticeText = {
           type: "normal",
           tibetan: "མུ་གེ་མེད་པར་བྱ་བའི་ཕྱིར་དང༌།",
           phonetics: "mou gué / mé par / dja wai / tchir dang",
-          translation: "dans le but de faire disparaître la famine,",
+          translation: "de faire disparaître la famine,",
           words: [
             {
               tibetan: "མུ་གེ་",
@@ -1355,7 +1331,7 @@ export const sojong: PracticeText = {
           phonetics:
             "djang tchoup ki / tchok ki / tcheu nam / yong sou / dzok par dja wai tchir dang",
           translation:
-            "dans le but de parachever complètement les [trente-sept] facteurs d'éveil,",
+            "de parachever complètement les [trente-sept] facteurs d'éveil,",
           words: [
             {
               tibetan: "བྱང་ཆུབ་ཀྱི་",
@@ -1397,7 +1373,7 @@ export const sojong: PracticeText = {
           phonetics:
             "lana mépa / yang dak par dzok pai / djang tchoup tok par / dja wai tchir",
           translation:
-            "et dans le but de réaliser l'insurpassable et authentique parfait éveil",
+            "et de réaliser l'insurpassable et authentique parfait éveil",
           words: [
             {
               tibetan: "བླ་ན་མེད་པ་",
@@ -4054,11 +4030,10 @@ export const sojong: PracticeText = {
             "Le Dharma énoncé par le Bhagavan est exposé de manière excellente dans le but de discipliner.",
           words: [
             {
-              tibetan: "བཅོམ་ལྡན་",
-              phonetics: "tchom dén",
-              translation: "le Bhagavan",
+              tibetan: "བཅོམ་ལྡན་འདས་ཀྱིས་",
+              phonetics: "tchom dén dé ki",
+              translation: "[par] le Bhagavan",
             },
-            { tibetan: "འདས་ཀྱིས་", phonetics: "dé ki", translation: "[par]" },
             {
               tibetan: "གསུངས་པའི་ཆོས་",
               phonetics: "soung pai tcheu",
