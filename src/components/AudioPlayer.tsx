@@ -1,4 +1,5 @@
 import { useRef, useState, useEffect, useCallback } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useAppDispatch, useAppSelector } from '../store/hooks';
 import { setSeekToTimestamp, setAudioPlayerCollapsed } from '../store/uiSlice';
 import './AudioPlayer.css';
@@ -11,10 +12,11 @@ interface AudioPlayerProps {
 const PHONE_QUERY = '(max-width: 600px), (max-height: 500px) and (orientation: landscape)';
 
 const SPEEDS = [0.8, 1, 1.2, 1.5, 1.8];
-const SPEED_KEY = 'ui.audioRate';
+// Vitesse mémorisée par texte (plusieurs textes peuvent partager la même piste, ex. FR/EN)
+const speedKey = (textKey: string) => `ui.audioRate:${textKey}`;
 
-function loadSpeed(): number {
-  const v = Number(localStorage.getItem(SPEED_KEY));
+function loadSpeed(textKey: string): number {
+  const v = Number(localStorage.getItem(speedKey(textKey)));
   return SPEEDS.includes(v) ? v : 1;
 }
 
@@ -28,7 +30,6 @@ function formatTime(seconds: number): string {
 export default function AudioPlayer({ src }: AudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const pendingSeekRef = useRef<number | null>(null);
-  const lastScrollY = useRef(0);
   const hideTimer = useRef<number | null>(null);
   const dispatch = useAppDispatch();
   const seekToTimestamp = useAppSelector((s) => s.ui.seekToTimestamp);
@@ -36,7 +37,12 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [loop, setLoop] = useState(false);
-  const [speed, setSpeed] = useState(loadSpeed);
+  const textKey = useLocation().pathname;
+  const [speed, setSpeed] = useState(() => loadSpeed(textKey));
+
+  useEffect(() => {
+    setSpeed(loadSpeed(textKey));
+  }, [textKey]);
   const [speedMenuOpen, setSpeedMenuOpen] = useState(false);
   const speedMenuRef = useRef<HTMLDivElement>(null);
   const collapsed = useAppSelector((s) => s.ui.audioPlayerCollapsed);
@@ -64,7 +70,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
 
   const chooseSpeed = (s: number) => {
     setSpeed(s);
-    localStorage.setItem(SPEED_KEY, String(s));
+    localStorage.setItem(speedKey(textKey), String(s));
     setSpeedMenuOpen(false);
   };
 
@@ -99,6 +105,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     const onEnded = () => {
       setPlaying(false);
       clearHideTimer();
+      dispatch(setAudioPlayerCollapsed(false));
     };
     const onLoadedMetadata = () => {
       setDuration(audio.duration);
@@ -119,19 +126,10 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       audio.removeEventListener('loadedmetadata', onLoadedMetadata);
       audio.removeEventListener('ended', onEnded);
     };
-  }, [clearHideTimer]);
+  }, [clearHideTimer, dispatch]);
 
   useEffect(() => {
     const phoneMq = window.matchMedia(PHONE_QUERY);
-    const handleScroll = () => {
-      const y = window.scrollY;
-      // Repli au défilement vers le bas ; le lecteur ne remonte qu'à la pause ou via le bouton haut-parleur
-      if (phoneMq.matches && y > lastScrollY.current + 8) {
-        clearHideTimer();
-        dispatch(setAudioPlayerCollapsed(true));
-      }
-      lastScrollY.current = y;
-    };
     // Passage en mode tablette/desktop (rotation, redimensionnement) : réafficher le lecteur
     const handleMqChange = () => {
       if (!phoneMq.matches) {
@@ -139,10 +137,8 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
         dispatch(setAudioPlayerCollapsed(false));
       }
     };
-    window.addEventListener('scroll', handleScroll, { passive: true });
     phoneMq.addEventListener('change', handleMqChange);
     return () => {
-      window.removeEventListener('scroll', handleScroll);
       phoneMq.removeEventListener('change', handleMqChange);
       dispatch(setAudioPlayerCollapsed(false));
     };

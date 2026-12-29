@@ -54,6 +54,10 @@
   transform: scale(0.9);
 }
 
+.recitation-counter--bump {
+  transform: scale(1.35);
+}
+
 .phrase-scroll-btn:active {
   opacity: 0.7;
 }

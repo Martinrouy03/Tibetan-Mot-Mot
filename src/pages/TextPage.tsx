@@ -260,7 +260,18 @@ export default function TextPage() {
     localStorage.setItem(TARA_COUNT_KEY, JSON.stringify({ day: recitationDay(), count }));
     setTaraCount(count);
   };
-  const incrementTaraCount = () => saveTaraCount(loadTaraCount() + 1);
+  const [counterBump, setCounterBump] = useState(false);
+  const counterBumpTimer = useRef<number | null>(null);
+  const incrementTaraCount = () => {
+    saveTaraCount(loadTaraCount() + 1);
+    // Petit grossissement de la bulle pour confirmer le +1
+    if (counterBumpTimer.current !== null) clearTimeout(counterBumpTimer.current);
+    setCounterBump(true);
+    counterBumpTimer.current = window.setTimeout(() => {
+      counterBumpTimer.current = null;
+      setCounterBump(false);
+    }, 300);
+  };
 
   const counterPressTimer = useRef<number | null>(null);
   const [counterPressing, setCounterPressing] = useState(false);
@@ -2028,6 +2039,15 @@ export default function TextPage() {
                     ↑
                   </button>
                 )}
+                {section.id === "lt-bienfaits" && (
+                  <button
+                    className="scroll-top-btn"
+                    aria-label="Dernière récitation : ajouter 1 au compteur"
+                    onClick={incrementTaraCount}
+                  >
+                    ✓
+                  </button>
+                )}
               </div>
             );
           })}
@@ -2144,7 +2164,7 @@ export default function TextPage() {
       </div>
       {textId === "louange-tara" && (
         <div
-          className={`recitation-counter${counterPressing ? " recitation-counter--pressing" : ""}`}
+          className={`recitation-counter${counterPressing ? " recitation-counter--pressing" : ""}${counterBump ? " recitation-counter--bump" : ""}`}
           aria-label={`${taraCount} récitations aujourd'hui (appui long pour retirer 1)`}
           title="Appui long pour retirer 1"
           onPointerDown={startCounterPress}
